@@ -1,0 +1,466 @@
+figure_id,page_id,scan_id,xyxy_px,kind,text_lines
+I-001.01,I-001,G-001,"0,0,756,1080",desky s ražbou,3
+I-002.01,I-002,N01-001,"548,221,2240,1453",pohlednice,4-5 7
+I-002.02,I-002,N01-001,"505,1560,2212,2704",pohlednice,9 11
+I-002.03,I-002,N01-001,"417,2821,2148,4021",pohlednice,13-15
+I-054.01,I-054,N03-005,"746,3370,2037,4008",novinový výstřižek s přípisem,28 31
+I-056.01,I-056,N03-007,"425,2519,1488,3774",novinový výstřižek s básní a přípisem,20-27 30
+I-102.01,I-102,N05-005,"240,1380,2023,2215",novinový výstřižek s přípisem,8 11 13-14 16
+I-109.01,I-109,N05-012,"351,2841,1937,3820",skupinová fotografie s datem na tabulce,31
+I-114.01,I-114,N05-017,"267,488,2065,1575",nekrolog s rukopisnou opravou a datem,6-15
+I-118.01,I-118,N05-021,"880,1906,1793,3897",novinový výstřižek s ručním doplněním,10-11
+I-126.01,I-126,N06-005,"0,3050,1317,3654",novinový výstřižek s nekrologem,19-21
+I-133.01,I-133,N06-012,"402,3164,2165,4290",novinový výstřižek s přípisem,12-15
+I-154.01,I-154,N07-009,"671,1675,1565,2297",Obrázek 1. Tělocvična,7 11
+I-155.01,I-155,N07-010,"815,568,1578,1216",Obr. 2. Hřiště pro házenou,3-4 8-13
+I-156.01,I-156,N07-011,"572,779,1432,1368",Obrázek 3. Hřiště pro odbíjenou,5-6 10-12
+I-156.02,I-156,N07-011,"591,2138,1355,2716",Obrázek 4. Kluziště,13-14 18
+I-157.01,I-157,N07-012,"434,214,1941,1216",Obrázek 5. Skupina na závěr veřejného cvičení,2 6
+I-158.01,I-158,N07-013,"345,1920,1665,3045",stvrzenka č. 448,13-21 23 25 27
+I-158.02,I-158,N07-013,"1254,1920,1633,2305",otisk spolkového razítka,14
+I-159a.01,I-159a,G-158a,"0,0,1700,2338",strojopis zápisu slavnostní valné hromady,3 5-15
+I-163.01,I-163,N07-018,"722,3036,1610,3751",novinový výstřižek,12-13
+I-164.01,I-164,N07-019,"0,0,1790,2824",strojopis pořadu,3-6 8-17 19 21-22 25 27
+I-164.02,I-164,N07-019,"616,2080,953,2450",otisk spolkového razítka,25
+II-003.01,II-003,M-003,"154,859,2023,3705",tištěná zdravice s podpisem a přípisem,10-20
+II-003.02,II-003,M-003,"1994,2496,2415,3693",portrét vedle zdravice,17
+II-004.01,II-004,M-004,"60,289,1930,3218",skupinová fotografie s tabulkou,3 5 7
+II-004.02,II-004,M-004,"1295,1570,1550,2140",tabulka se znakem a datem,5
+II-005.01,II-005,M-005,"45,121,1855,3194",skupinová fotografie s oříznutým popiskem,4-5
+II-005.02,II-005,M-005,"1437,1543,1696,1974",světlá plocha se dvěma kruhy před skupinou,
+II-008.01,II-008,M-008,"158,0,2029,2165",fotokopie rukopisných vzpomínek,4-8
+II-008.02,II-008,M-008,"301,2188,1750,3096",úryvek básně z rukopisu na I-109,11-22
+II-009.01,II-009,M-009,"329,515,1954,1647",divadelní fotografie s nápisy,4 6 8-9
+II-009.02,II-009,M-009,"1731,802,1955,924",malovaná cedule s hlavou vola vpravo u kulisy,6
+II-009.03,II-009,M-009,"1082,1232,1339,1369",tabulka s nápisem pod jevištěm,8-9
+II-009.04,II-009,M-009,"345,1632,1960,2736",skupinová fotografie v kostýmech,4
+II-009.05,II-009,M-009,"451,2816,1907,3873",výstřižek z PRIO,12-16
+II-009.06,II-009,M-009,"487,3287,1311,3824",fotografie průvodu ve výstřižku,15
+II-010.01,II-010,M-010,"536,0,2075,2315",parte s rukopisným přípisem po levé straně,4 7 9 11-14 16-17 19-26 28 30-32 34
+II-010.02,II-010,M-010,"1154,64,1392,415",kříž v záhlaví parte,7
+II-010.03,II-010,M-010,"263,2299,2294,3933",vytištěná výzva s rukopisným datem,37-46
+II-011.01,II-011,M-011,"34,7,736,1123",přední strana členského průkazu,4-6 8-12 15-16 24
+II-011.02,II-011,M-011,"97,81,269,392",železniční známka,4-6
+II-011.03,II-011,M-011,"306,634,421,751",znak na průkazu,11-12
+II-011.04,II-011,M-011,"1075,25,1736,948",levá strana legitimace s portrétem a podpisem,19-22 24
+II-011.05,II-011,M-011,"1136,72,1715,688",portrét na legitimaci,19
+II-011.06,II-011,M-011,"339,1177,1799,3266",leták k náboru do hokejbalu,26-36 38 40-44 46
+II-011.07,II-011,M-011,"1071,1193,1797,1890",fotografie hráčů v horní části letáku,26-27
+II-011.08,II-011,M-011,"344,1867,1075,2573",fotografie hráčů v dolní části letáku,28-30
+II-011.09,II-011,M-011,"364,2743,591,2999",znak hokejbalu nalevo,38
+II-011.10,II-011,M-011,"1539,2745,1765,3003",znak hokejbalu napravo,38
+II-017.01,II-017,M-017,"311,346,2240,2905",pokračování strojopisných dějin oddílu s rukopisným dodatkem,4-10 12 14
+II-017.02,II-017,M-017,"365,2932,2140,3810",fotografie křtu hřiště s popiskem nad snímkem a vpravo,16 18
+II-018.01,II-018,M-018,"297,0,2269,2785",vytištěný zápis z kroniky házené,4-6
+II-018.02,II-018,M-018,"74,2779,1739,3843",fotografie dorostenek s popiskem vpravo,8
+II-019.01,II-019,M-019,"0,0,1649,2497",pokračování zápisu z kroniky házené,4-7
+II-019.02,II-019,M-019,"0,2483,1639,2805",dolepený text o dějinách a složení týmu,9-10
+II-019.03,II-019,M-019,"1724,30,2251,705",výroční znak DHC Sokol Poruba,12-14
+II-019.04,II-019,M-019,"1639,715,2348,2344",portrét na listu,18
+II-019.05,II-019,G-hazena-4,"0,0,832,1496",samostatný snímek téhož portrétu v širším záběru,18
+II-019.06,II-019,M-019,"159,2793,1641,3595",skupinová fotografie s popiskem vpravo,20-25
+II-020.01,II-020,M-020,"2,141,2296,1676",fotografie družstva žen s titulkem nahoře,4
+II-020.02,II-020,M-020,"23,1668,1354,2443",černobílá fotografie družstva ve střední části listu,4
+II-020.03,II-020,M-020,"6,2480,1381,3542",barevná fotografie před brankou s diplomem,
+II-020.04,II-020,M-020,"1379,1925,2257,3320",část vytištěného hodnocení utkání s rukopisnými dodatky,6 9 12-15 17-18
+II-021.01,II-021,M-021,"164,0,1848,739",tištěná zpráva o Sokolském dni,4-5
+II-021.02,II-021,M-021,"0,733,719,2395",výstřižek s fotografií tréninku vlevo,8-10
+II-021.03,II-021,M-021,"0,873,707,1299",snímek hřiště ve výstřižku,10
+II-021.04,II-021,M-021,"719,721,2192,2327",oříznutý plakát vpravo,13-15 17 19-21 24-26
+II-021.05,II-021,M-021,"0,2388,1039,3482",snímek trojice vlevo dole,31 33
+II-021.06,II-021,G-sokolsky_den-sokolsky_den_2,"0,0,1920,4160",samostatný snímek téže trojice včetně času pořízení,31 33 35
+II-021.07,II-021,M-021,"1106,2302,2180,3491",snímek dvojice vpravo dole,37
+II-021.08,II-021,G-sokolsky_den-sokolsky_den_2,"791,2128,1324,2324",nápisy na fialovém tričku uprostřed fotografie,33
+II-022.01,II-022,M-022,"18,6,1431,1996",plakát memoriálu s fotografií brankáře,4-9 11 13
+II-022.02,II-022,M-022,"26,6,1421,1209",fotografie brankáře na plakátu,4-6 11
+II-022.03,II-022,M-022,"202,1763,412,1965",sokolský znak na plakátu,
+II-022.04,II-022,M-022,"1076,1743,1305,1987",znak hokejbalu na plakátu,13
+II-022.05,II-022,M-022,"1435,0,2369,1865",fotografie s pohárem a dvěma popisky,15-16
+II-022.06,II-022,M-022,"1561,1853,2232,2790",portrét hokejbalisty,18
+II-022.07,II-022,M-022,"41,2016,1441,2974",skupinová fotografie se záhlavím článku,20-23
+II-022.08,II-022,M-022,"53,3013,1392,3610",výstřižek o ocenění s rukopisnou šipkou,26
+II-022.09,II-022,M-022,"1382,2776,2389,3708",snímek vpravo u šipky,26
+II-022.10,II-022,M-022,"559,281,949,683",číslo a znak na dresu brankáře,11
+II-023.01,II-023,M-023,"0,158,1061,1459",snímek dětí při cvičení s textem pod fotografií,4 6 8-9
+II-023.02,II-023,M-023,"81,2199,871,3469",letáček s fotografií tanečního kroužku a rukopisnými nápisy,11-14 16-17
+II-023.03,II-023,M-023,"84,2613,852,3455",fotografie na letáčku tanečního kroužku Bailando,11-14 16-17
+II-023.04,II-023,M-023,"1050,166,2254,957",leták s postavou mažoretky a kontakty,19-25
+II-023.05,II-023,M-023,"1912,179,2240,952",postava mažoretky na letáku Daisy Ostrava,24-25
+II-023.06,II-023,M-023,"1270,950,2005,1423",fotografie dívek s nápisy na zádech,25 28-29 31-32 34-35 37-38
+II-023.07,II-023,M-023,"1053,1411,2212,1509",páska s adresou,41
+II-023.08,II-023,M-023,"935,1517,2263,3471",výstřižek s oznámením soutěže a snímkem mažoretky,43-46 50-51 53-55
+II-023.09,II-023,C-019,"1780,2368,2491,3319",postava s ozdobou ve vlasech na plakátu Porubského poháru,45-46 54
+II-023.10,II-023,M-023,"2035,3192,2177,3354",piktogram poháru vedle názvu soutěže,54
+II-023.11,II-023,C-019,"1053,2368,2493,3322",výřez ze zřetelnějšího snímku s adresou a postavou,50-51
+II-023.12,II-023,M-023,"1314,1160,1440,1263",první nápis na zádech zleva,28-29
+II-023.13,II-023,M-023,"1482,1200,1607,1312",druhý nápis na zádech zleva,31-32
+II-023.14,II-023,M-023,"1670,1203,1813,1297",třetí nápis na zádech zleva,34-35
+II-023.15,II-023,M-023,"1858,1185,1994,1274",čtvrtý nápis na zádech zleva,37-38
+II-024.01,II-024,M-024,"260,10,1849,2142",vytištěná historie tenisového oddílu s rukopisným doplněním,4-9
+II-024.02,II-024,M-024,"110,2220,887,2919",fotografie předsedy oddílu na výroční schůzi,11
+II-024.03,II-024,M-024,"997,2206,1937,2940",fotografie trojice tenistů,13-14
+II-025.01,II-025,M-025,"57,0,1673,1540",ocenění se znakem hokejového klubu,4-12
+II-025.02,II-025,M-025,"639,1016,1097,1473",znak na ocenění,12
+II-025.03,II-025,M-025,"1647,176,2352,1257",portrét s rukopisnými údaji nahoře a dole,14 16-34
+II-025.04,II-025,M-025,"145,1516,1406,2223",pozvánka na zápas s fotografií tří mužů,36-44
+II-025.05,II-025,M-025,"1156,1530,1384,1746",znak v pravém horním rohu pozvánky,39
+II-025.06,II-025,M-025,"1250,2074,1390,2187",značka generálního partnera na pozvánce,43-44
+II-025.07,II-025,M-025,"131,2273,1835,3209",barevná fotografie dvojice tenistů s popiskem,46
+II-026.01,II-026,M-026,"104,6,829,1082",fotografie s gratulací,4
+II-026.02,II-026,M-026,"829,18,1754,878",skupinová fotografie u příležitosti jubilea,7-8 10
+II-026.03,II-026,M-026,"1758,25,2285,943",fotografie dvojice vpravo nahoře,12
+II-026.04,II-026,M-026,"92,1127,988,1915",jubilant s fotografií v rámu,14
+II-026.05,II-026,M-026,"102,1443,510,1805",reprodukce snímku v rámu na fotografii,14
+II-026.06,II-026,M-026,"960,998,2285,1932",členové oddílu tenisu v interiéru,16-19
+II-026.07,II-026,M-026,"1277,2132,2202,3081",členové oddílu tenisu před saunou,21
+II-026.08,II-026,M-026,"23,1954,1250,3428",levá část černobílého letáku,24-28 31-32 34 36-37 40-45
+II-026.09,II-026,M-026,"1248,3153,2249,3428",oddělená dolní část téhož letáku vpravo,41 43 46-48 53
+II-026.10,II-026,C-006,"0,0,2434,3536",samostatný barevný snímek letáku,24-28 31-32 34 36-37 40-53 56-58
+II-026.11,II-026,C-006,"1915,53,2434,645",znak pořadatele,25
+II-026.12,II-026,C-006,"0,1015,2434,2177",fotografie kurtu v pozadí letáku,28 31-32 34 36-37
+II-026.13,II-026,C-006,"87,1867,776,2569",kruhový výřez s fotografií haly,40
+II-026.14,II-026,C-006,"852,1851,1626,2620",kruhový výřez s fotografií táboráku,42
+II-026.15,II-026,C-006,"1662,1421,2434,2326",kruhový výřez s fotografií bazénu,44
+II-026.16,II-026,C-006,"0,1177,1589,1437",nápisy a znak na plachtě za kurtem,31-32 34 36-37
+II-027.01,II-027,M-027,"14,3,1410,702",zpráva z oddílu boxu,4-8
+II-027.02,II-027,M-027,"1403,35,2019,621",výstřižek s částečně zakrytým datem a fotografií dvojice,10-11 13-14 16
+II-027.03,II-027,M-027,"1404,43,2019,355",fotografie dvojice ve výstřižku,10-11 16
+II-027.04,II-027,M-027,"61,688,1245,1591",fotografie předávání ocenění v ringu,4-8 18
+II-027.05,II-027,M-027,"1349,676,2027,1590",výstřižek o volejbalu s fotografií družstva,20-23
+II-027.06,II-027,M-027,"1365,690,1458,789",znak volejbalu,20
+II-027.07,II-027,M-027,"1351,860,2025,1576",fotografie družstva žen s trenérem,23
+II-027.08,II-027,M-027,"190,1596,1866,3176",plakát příměstského tábora,25-28 30 32-35
+II-027.09,II-027,M-027,"195,1603,476,1854",sokolský znak na plakátu,25
+II-027.10,II-027,M-027,"197,2140,998,2688",skupinová fotografie vlevo na plakátu,28
+II-027.11,II-027,M-027,"1036,2043,1807,2693",fotografie z tělocvičny vpravo na plakátu,28
+II-027.12,II-027,M-027,"1451,40,1857,202",částečně zakrytý nápis za oběma boxery,10-11
+II-027.13,II-027,M-027,"241,1382,533,1465",nápis na ceduli v ringu,18
+II-028.01,II-028,M-028,"201,0,1911,2438",list s historií odbíjené,4-15
+II-028.02,II-028,M-028,"183,2433,1128,3173",fotografie ze soustředění vlevo,17-19
+II-028.03,II-028,M-028,"1271,2796,1822,3191",fotografie ze soustředění vpravo,17 20-22
+II-029.01,II-029,M-029,"8,0,915,808",fotografie volejbalistek vlevo,4-7
+II-029.02,II-029,M-029,"936,10,1807,716",fotografie volejbalistek vpravo,
+II-029.03,II-029,M-029,"45,824,895,2079",pozvánka na ples s oříznutým programem,9-18 20-32 34-36
+II-029.04,II-029,M-029,"237,1105,620,1681",siluety tanečníků na pozvánce,34-36
+II-029.05,II-029,M-029,"945,872,1809,1408",skupinová fotografie s balónky,
+II-029.06,II-029,M-029,"915,1401,1982,2162",fotografie juniorek se šipkami u jmen,38
+II-029.07,II-029,M-029,"7,2315,991,3055",fotografie z plesu,40
+II-029.08,II-029,M-029,"986,2307,1950,3017",fotografie od stolu,42
+II-030.01,II-030,M-030,"199,26,2066,1749",novinový výstřižek o 110. výročí,5-6 8 10 12 14-16
+II-030.02,II-030,M-030,"205,181,446,430",znak v prvním sloupci,
+II-030.03,II-030,M-030,"1453,159,2064,720",fotografie sokolovny ve třetím sloupci,
+II-030.04,II-030,M-030,"211,1124,812,1722",fotografie cvičení v prvním sloupci,
+II-030.05,II-030,M-030,"1733,1885,2060,2221",samostatný znak,
+II-030.06,II-030,M-030,"66,2177,1630,3385",plakát oslav,19-25 27 29
+II-030.07,II-030,M-030,"84,2494,1611,3373",budova v pozadí plakátu s částí nápisu,29
+II-030.08,II-030,M-030,"1622,2325,2221,3375",novoročenka se sletovým motivem,31-35 37
+II-030.09,II-030,M-030,"1993,2373,2073,2446",znak nad názvem sletu na novoročence,31-33
+II-031.01,II-031,C-036,"150,0,2385,1285",výstřižek s tiráží,5-14 16-17 19-20
+II-031.02,II-031,C-036,"905,73,1630,579",sokolovna na dobové pohlednici,16-17
+II-031.03,II-031,C-036,"268,1266,2213,3897",podklad pro článek,23-31 33 35 37-43
+II-032.01,II-032,M-032,"596,8,1632,1049",výstřižek s pozvánkou,5-7
+II-032.02,II-032,M-032,"625,373,1576,972",fotografie ze cvičení,7
+II-032.03,II-032,M-032,"44,1024,731,2286",první část pozvánky s rukopisným začátkem,12 14 16
+II-032.04,II-032,M-032,"820,1045,1433,2384",druhá část pozvánky,18-21
+II-032.05,II-032,M-032,"1532,1060,2163,2328",třetí část pozvánky s rukopisným nadpisem,10 23 25-33
+II-032.06,II-032,M-032,"1537,1712,2153,2086",zmenšená pozvánka se dvěma znaky,25-32
+II-032.07,II-032,M-032,"1552,1737,1617,1804",levý znak na zmenšeném plakátu,25
+II-032.08,II-032,M-032,"2080,1746,2150,1810",pravý znak na zmenšeném plakátu,25
+II-032.09,II-032,M-032,"1538,1785,2154,2079",průčelí v pozadí zmenšeného plakátu,26-32
+II-032.10,II-032,M-032,"1559,2120,2130,2322",znak a nápis,33
+II-032.11,II-032,M-032,"27,2359,2201,3408",část sletového plakátu,35-37
+II-033.01,II-033,M-033,"0,0,2298,3168",článek s rukopisným nadpisem,4-5 7-12
+II-034.01,II-034,M-034,"539,167,1830,1630",fotografie při zahájení s popisky po stranách,4-5 7 9
+II-034.02,II-034,M-034,"165,1610,2111,2531",skupinová fotografie oceněných,11
+II-034.03,II-034,M-034,"152,2647,815,3422",fotografie členů vlevo,13
+II-034.04,II-034,M-034,"802,2652,1536,3444",fotografie členů uprostřed,13
+II-034.05,II-034,M-034,"1519,2657,2144,3465",fotografie členů vpravo,13
+II-035.01,II-035,K1-013,"71,0,758,1004",fotografie se starostou,4
+II-035.02,II-035,K1-013,"732,0,1547,517",fotografie cvičení dětí,6
+II-035.03,II-035,K1-013,"945,448,1370,995",fotografie běžící dívky,6
+II-035.04,II-035,K1-013,"72,1002,489,1515",fotografie boxu,16 36-37
+II-035.05,II-035,K1-013,"554,997,952,1536",fotografie pod stanem,8-9 16 36-37
+II-035.06,II-035,K1-013,"554,999,949,1156",nápisy na okraji a střeše stanu,8-9
+II-035.07,II-035,K1-013,"965,995,1628,1459",fotografie hokejbalistů přelepující starší popisek,11-12 16
+II-035.08,II-035,K1-013,"1180,998,1436,1054",tabule s názvem hřiště za hokejbalisty,11-12
+II-035.09,II-035,K1-013,"102,1538,877,1981",fotografie mladých házenkářek,16 36-37
+II-035.10,II-035,K1-013,"1019,1497,1589,2085",fotografie dvou starostů,14
+II-035.11,II-035,K1-013,"171,1963,734,2570",fotografie volejbalu,16 18-19 36-37
+II-035.12,II-035,K1-013,"748,2265,979,2570",portrét s medailí,
+II-035.13,II-035,K1-013,"1025,2069,1589,2563",čestné uznání,21-28 30
+II-035.14,II-035,K1-013,"1048,2086,1105,2146",znak na čestném uznání vlevo,21
+II-035.15,II-035,K1-013,"1558,2084,1584,2144",okraj znaku na čestném uznání vpravo,21
+II-035.16,II-035,K1-013,"1026,2183,1582,2484",sokolovna s autem na čestném uznání,32
+II-035.17,II-035,M-035,"1154,1326,1932,1552",přelepený rukopisný popisek,36-37
+II-036.01,II-036,K1-014,"28,94,535,606",předávání ocenění vlevo nahoře,4
+II-036.02,II-036,K1-014,"520,100,1139,609",předávání ocenění uprostřed nahoře,5
+II-036.03,II-036,K1-014,"1111,102,1522,630",předávání ocenění vpravo nahoře,6
+II-036.04,II-036,K1-014,"36,599,558,1229",předávání ocenění vlevo ve druhé řadě,8 12
+II-036.05,II-036,K1-014,"545,594,986,1246",portrét uprostřed druhé řady,9
+II-036.06,II-036,K1-014,"969,597,1517,1269",předávání ocenění vpravo ve druhé řadě,10
+II-036.07,II-036,K1-014,"61,1381,1491,2419",fotografie desek kroniky a pamětních hrnků,15-19 22 25 27 30 32 34 37
+II-036.08,II-036,K1-014,"72,1647,1471,2410",desky kroniky na snímku s hrnky,15-19
+II-036.09,II-036,K1-014,"581,1392,854,1741",zadní levý hrnek s rozostřeným nápisem,22
+II-036.10,II-036,K1-014,"844,1411,1163,1884",prostřední hrnek s letopočty,25 27
+II-036.11,II-036,K1-014,"1154,1483,1488,1945",pravý přední hrnek s vyobrazením sokolovny,30 32 34
+II-037.01,II-037,K1-015,"170,8,1278,801",skupinová fotografie družstva s pohárem,4 6-21 23
+II-037.02,II-037,K1-015,"13,990,743,1422",fotografie družstva žen,25
+II-037.03,II-037,K1-015,"10,1445,741,2122",fotografie z utkání,27 29-32
+II-037.04,II-037,K1-015,"792,1000,1532,2144",fotografie s darovacím šekem,34 36 38-45 47-48
+II-037.05,II-037,K1-015,"1134,1319,1286,1396",znak na žlutém tričku,36
+II-037.06,II-037,K1-015,"864,1752,1016,1912",znak DHC Sokol Poruba na šeku,40-41
+II-037.07,II-037,K1-015,"1350,1773,1499,1920",znak HAIMA Ostrava na šeku,43
+II-038.01,II-038,K1-016,"251,6,1522,934",skupinová fotografie hokejbalistů,5-8 11-12 15-16
+II-038.02,II-038,K1-016,"614,267,886,339",tabule s názvem klubu a hřiště nad skupinou,11-12
+II-038.03,II-038,K1-016,"677,148,823,271",ukazatel skóre nad tabulí,5-8
+II-038.04,II-038,K1-016,"263,1079,1500,1952",koláž hokejbalistů se znakem,19 21 24-26 29-30 33-35
+II-038.05,II-038,K1-016,"266,1082,506,1434",část postavy hráče v levém horním rohu koláže,19
+II-038.06,II-038,K1-016,"491,1082,1387,1799",dvojice hráček v horní části koláže,24-26
+II-038.07,II-038,K1-016,"272,1177,802,1804",souboj o míček vlevo v koláži,21
+II-038.08,II-038,K1-016,"519,1492,1108,1950",hráč s hokejkou dole v koláži,29-30
+II-038.09,II-038,K1-016,"1199,1079,1480,1326",část znaku oddílu vpravo nahoře,
+II-038.10,II-038,K1-016,"1094,1476,1493,1952",portrét se zlatou medailí vpravo dole,
+II-038.11,II-038,K1-016,"693,1333,831,1496",znak na dresu s číslem 17,26
+II-038.12,II-038,K1-016,"847,1310,997,1509",znak na dresu s číslem 6,26
+II-038.13,II-038,K1-016,"745,1617,1013,1739",nápis za hráčem ve spodní části koláže,29-30
+II-039.01,II-039,K1-017,"311,0,1453,1663",plakát s pozvánkou na tábor,4-6 8-12 14-19
+II-039.02,II-039,K1-017,"348,0,544,189",sokolský znak v záhlaví plakátu,4
+II-039.03,II-039,K1-017,"347,297,859,717",děti v kruhu na levém snímku,4-6
+II-039.04,II-039,K1-017,"887,295,1406,717",děti na atrakci vpravo,4-6
+II-039.05,II-039,K1-017,"1129,1151,1414,1436",QR kód,16-17
+II-039.06,II-039,K1-017,"347,1548,450,1659",značka Facebooku na plakátu,19
+II-039.07,II-039,K1-017,"811,1540,927,1662",sokolský znak v patě plakátu,19
+II-039.08,II-039,K1-017,"1270,1538,1378,1648",značka Instagramu na plakátu,19
+II-039.09,II-039,K1-017,"77,1671,798,2671",plakát tanečního kroužku,21-33
+II-039.10,II-039,K1-017,"121,1810,196,1958",levá silueta tanečnice,22
+II-039.11,II-039,K1-017,"699,1804,778,1933",pravá silueta tanečnice,22
+II-039.12,II-039,K1-017,"291,2190,604,2471",dvojice lektorek,30
+II-039.13,II-039,K1-017,"683,2569,769,2662",znak Sokola v patě plakátu tanečního kroužku,33
+II-039.14,II-039,F-002,"1136,2722,2541,3833",pokladní doklad před přelepením,36-41 43-44 46-48 51-52 54-55 57-60 62
+II-039.15,II-039,F-002,"1147,2838,1298,2988",znak Sokola na pokladním dokladu,36-41
+II-039.16,II-039,K1-017,"1242,1644,1689,1994",skupinová fotografie ve výstřižku,65-66
+II-040.01,II-040,K1-018,"82,10,789,1046",portrét před projekcí,4 6-7
+II-040.02,II-040,K1-018,"393,107,526,279",vlajka a olympijské kruhy na projekci,4
+II-040.03,II-040,K1-018,"887,27,1616,1034",trojice na slavnosti,9
+II-040.04,II-040,K1-018,"883,1089,1609,1677",předávání ocenění,11
+II-040.05,II-040,K1-018,"67,1371,818,2519",pozvánka na valnou hromadu,14-23 25-36
+II-040.06,II-040,K1-018,"157,1761,229,1838",sokolský znak na pozvánce,18
+II-040.07,II-040,K1-018,"898,1899,1230,2411",portrét s pamětním listem ve výstřižku,40 42 44 46 48 50 52-54 57
+II-040.08,II-040,K1-018,"998,2142,1112,2175",znak s nápisem na tričku,40
+II-040.09,II-040,K1-018,"939,2189,1183,2370",pamětní list na fotografii,42 44 46 48 50
+II-040.10,II-040,K1-018,"1040,2290,1079,2325",vlajka a olympijské kruhy na pamětním listu,42 46
+II-041.01,II-041,K1-019,"461,109,1565,808",skupinová fotografie ve výstřižku nahoře,5-10
+II-041.02,II-041,K1-019,"1118,369,1264,562",znak s nápisem nad kresbami na tričku,7
+II-041.03,II-041,K1-019,"1262,488,1423,588",znak a nápis na míči,8
+II-041.04,II-041,K1-019,"836,1110,1537,1531",fotografie z tělocvičny ve druhém výstřižku,14-16
+II-041.05,II-041,K1-019,"836,1672,1539,2242",reprodukce staré pohlednice ve třetím výstřižku,20 28-29 31-34
+II-041.06,II-041,K1-019,"836,1680,1276,1865",dvouřádkové razítko na pohlednici,32-33
+II-041.07,II-041,K1-019,"624,2459,1086,2614",část tiráže,39-43
+II-041.08,II-041,K1-019,"638,2472,887,2549",značka a název PRIO,39
+II-042.01,II-042,K1-020,"115,0,872,655",členové výboru před poháry,4
+II-042.02,II-042,K1-020,"935,7,1628,663",účastníci valné hromady,6
+II-042.03,II-042,K1-020,"931,998,1302,1349",portrét ve výstřižku,24-29
+II-042.04,II-042,K1-020,"83,1456,871,1882",snímek vlevo ve druhé řadě,32
+II-042.05,II-042,K1-020,"925,1456,1617,1909",snímek vpravo ve druhé řadě,34-35
+II-042.06,II-042,K1-020,"63,1930,402,2384",portrét vlevo ve třetí řadě,39-41
+II-042.07,II-042,K1-020,"393,1931,1333,2525",skupinová fotografie ve třetí řadě,37 43
+II-042.08,II-042,K1-020,"1327,1943,1689,2399",portrét vpravo ve třetí řadě,45-46
+II-043.01,II-043,K1-021,"176,1408,983,1588",poháry na polici,
+II-043.02,II-043,K1-021,"182,2042,998,2708",skupinová fotografie na radnici,15-17 19 21
+II-043.03,II-043,K1-021,"794,2323,923,2501",dres se třemi vykřičníky,21
+II-043.04,II-043,K1-021,"1073,1458,1566,2084",boxeři ve výstřižku vpravo,25 27-30 32 34-36
+II-043.05,II-043,K1-021,"1155,1572,1314,1683",projekce za skupinou boxerů,
+II-043.06,II-043,K1-021,"1228,1736,1487,1916",reklamní tabule se střechou,27-30
+II-043.07,II-043,K1-021,"1325,1928,1549,2028",nápis na podlaze boxerského ringu,32
+II-044.01,II-044,K1-022,"25,0,660,620",plakát s kresbou sokolovny,4-5
+II-044.02,II-044,K1-022,"56,480,167,599",sokolský znak vlevo dole na plakátu,4-5
+II-044.03,II-044,K1-022,"864,0,1551,753",dvě děti na trampolíně,7
+II-044.04,II-044,K1-022,"64,1352,753,2116",skupinová fotografie venku,7
+II-044.05,II-044,K1-022,"888,1321,1558,2069",cvičení s míči,7
+II-044.06,II-044,K1-022,"101,2178,780,2715",skupinová fotografie v tělocvičně,7
+II-044.07,II-044,K1-022,"911,2165,1573,2668",skupinová fotografie před budovou,7
+II-045.01,II-045,K1-023,"0,0,1008,1558",plakát se dvěma znaky a fotografií v pozadí,4 6 8-17 30
+II-045.02,II-045,K1-023,"0,17,169,199",levý sokolský znak a název jednoty,6
+II-045.03,II-045,K1-023,"819,17,995,199",pravý sokolský znak s přerušeným nápisem,6
+II-045.04,II-045,K1-023,"12,39,987,1490",světlá fotografie dětí za textem plakátu,8-16
+II-045.05,II-045,K1-023,"989,85,1716,465",fotografie sportovkyně s trenérem,20-21
+II-045.06,II-045,K1-023,"1021,761,1675,1555",dvojice hráčů s pohárem,24 26 28
+II-045.07,II-045,K1-023,"840,2024,1561,2545",skupinová fotografie mažoretek,33 38 40-41 43 45-46
+II-045.08,II-045,K1-023,"1100,2284,1155,2360",diplom uprostřed fotografie mažoretek,40-41
+II-045.09,II-045,K1-023,"1482,2452,1543,2491",značka CMA na pravém okraji stupně vítězů,34 43
+II-045.10,II-045,K1-023,"1130,990,1196,1085",prapor s nápisem za hráči,24
+II-045.11,II-045,K1-023,"1230,1108,1399,1225",vykřičníky na dresech,26
+II-045.12,II-045,K1-023,"845,2085,1528,2178",žlutá písmena za mažoretkami,38
+II-046.01,II-046,K1-024,"531,118,1279,710",hokejbalové družstvo pod titulkem článku,5 15-16
+II-046.02,II-046,K1-024,"475,1382,1216,2328",dvojice na fotografii u rozhovoru,20 27-28
+II-046.03,II-046,K1-024,"1254,1382,1618,2037",samostatný portrét brankářky,20 28 30
+II-047.01,II-047,K2-001,"60,18,789,765",fotografie vlevo nahoře,4 7-12 14-16
+II-047.02,II-047,K2-001,"264,1126,1445,1858",snímek z utkání se šipkou od popisku,19 21
+II-047.03,II-047,K2-001,"268,1869,1455,2614",skupinová fotografie před brankou,19
+II-048.01,II-048,K2-002,"0,0,770,1230",plakát s mažoretkou a sokolským znakem,4-7 9 11-13
+II-048.02,II-048,K2-002,"0,276,765,1220",mažoretka s hůlkou na plakátu,5-7 13
+II-048.03,II-048,K2-002,"558,915,663,1030",sokolský znak pod adresou haly,11-12
+II-048.04,II-048,K2-002,"805,0,1575,638",fotografie ze soutěže,15 17 19 21
+II-048.05,II-048,K2-002,"1336,28,1558,204",nápis za soutěžícími,17
+II-048.06,II-048,K2-002,"981,208,1098,296",diplom na fotografii vlevo,15
+II-048.07,II-048,K2-002,"1112,163,1223,254",diplom na fotografii uprostřed,15
+II-048.08,II-048,K2-002,"1277,180,1392,283",diplom na fotografii vpravo,15
+II-048.09,II-048,K2-002,"1070,232,1176,372",žlutý sáček s drobným potiskem,19
+II-048.10,II-048,K2-002,"1130,434,1209,572",číslice před prostřední soutěžící,19
+II-048.11,II-048,K2-002,"79,1354,715,1964",fotografie u stolu,23
+II-048.12,II-048,K2-002,"804,796,1568,1939",skupinová fotografie z plesu vpravo,25 27 29-31
+II-048.13,II-048,K2-002,"11,1937,1172,2650",skupinová fotografie z plesu dole,25 27 29-31
+II-049.01,II-049,K2-003,"67,1348,799,1918",snímek u článku vlevo,9-11 13-14 16-17
+II-049.02,II-049,K2-003,"305,1494,426,1782",pás přes rameno na snímku v levém výstřižku,16
+II-049.03,II-049,K2-003,"877,995,1584,2103",boxer s pohárem a diplomem,20 22 24-25 27-31 33 35 37 41
+II-049.04,II-049,K2-003,"1089,1002,1409,1165",nápis za boxerem,20
+II-049.05,II-049,K2-003,"1225,1510,1306,1613",sokolský znak na dresu,41
+II-049.06,II-049,K2-003,"1150,1614,1226,1716",medaile před nápisem na hrudi,22 24-25 41
+II-049.07,II-049,K2-003,"1302,1634,1521,1989",diplom na snímku vpravo,27-31 33 35
+II-049.08,II-049,K2-003,"1331,1916,1496,1964",čtyři značky u paty diplomu,27 29 35
+II-049.09,II-049,K2-003,"929,1508,1130,2011",pohár na snímku vpravo,37
+II-049.10,II-049,K2-003,"56,2009,784,2565",děti v tělocvičně,39
+II-049.11,II-049,K2-003,"406,1738,513,1802",nápis na trenýrkách boxera,13-14
+II-049.12,II-049,K2-003,"1074,1660,1282,1748",nápis na černém dresu pod medailí,24-25
+II-050.01,II-050,K2-004,"60,3,1138,360",záhlaví oddílu se dvěma znaky,4-6
+II-050.02,II-050,K2-004,"63,181,222,353",levý znak DHC v záhlaví,6
+II-050.03,II-050,K2-004,"978,161,1135,340",pravý znak DHC v záhlaví,6
+II-050.04,II-050,K2-004,"1202,0,1642,622",černobílá fotografie hráčky,7
+II-050.05,II-050,K2-004,"46,409,1073,1250",skupinová fotografie nad městem,7 9-10 14-16
+II-050.06,II-050,K2-004,"49,1276,955,2076",večerní snímek na náměstí,14-16
+II-050.07,II-050,K2-004,"31,2076,965,2669",snímek v hale,9-10
+II-050.08,II-050,K2-004,"973,1515,1699,2671",skupinová fotografie před budovou s hodinami,9-10
+II-051.01,II-051,K2-005,"166,75,1339,884",skupinová fotografie na náměstí,20-23
+II-051.02,II-051,K2-005,"6,907,774,2103",skupinová fotografie na vyhlídce,20-23
+II-051.03,II-051,K2-005,"856,904,1626,2093",plakát příměstského tábora,4-5 7 9-15 17-18
+II-051.04,II-051,K2-005,"864,910,1241,1287",horní snímek vlevo na plakátu,7
+II-051.05,II-051,K2-005,"1236,908,1624,1084",horní snímek vpravo na plakátu,4-5 7
+II-051.06,II-051,K2-005,"1236,1073,1623,1284",snímek pod ním,7
+II-051.07,II-051,K2-005,"867,1349,1062,1554",levý kruhový snímek,9
+II-051.08,II-051,K2-005,"1155,1450,1346,1648",prostřední kruhový snímek,9
+II-051.09,II-051,K2-005,"1423,1345,1615,1554",pravý kruhový snímek,9
+II-051.10,II-051,K2-005,"1461,1932,1604,2068",QR kód,14
+II-051.11,II-051,K2-005,"1228,951,1356,1066",nápis na zádech u okraje snímku,4-5
+II-052.01,II-052,K2-006,"0,7,791,811",koláž k mistrovství světa,4
+II-052.02,II-052,K2-006,"879,326,1666,866",klubová grafika s maskoty,8
+II-052.03,II-052,K2-006,"881,540,1122,858",maskot vlevo,8
+II-052.04,II-052,K2-006,"1141,349,1411,681",klubový znak,8
+II-052.05,II-052,K2-006,"1225,578,1309,654",kruhový sokolský znak pod hokejkou,8
+II-052.06,II-052,K2-006,"1412,469,1665,865",maskot vpravo,8
+II-052.07,II-052,K2-006,"924,1270,1566,1686",horní snímek z utkání ve výstřižku,13-15 17
+II-052.08,II-052,K2-006,"921,1685,1565,2078",dolní snímek z utkání ve výstřižku,13-16
+II-052.09,II-052,K2-006,"557,2170,1315,2667",snímek zápasu Poruby proti Malenovicím,21-27
+II-053.01,II-053,K2-007,"33,12,731,1090",parte s portrétem,5-7 9-12 14-15 17-19 21-23
+II-053.02,II-053,K2-007,"410,141,666,396",portrét na parte,15
+II-054.01,II-054,W-001,"0,0,1131,1600",parte s portrétem,5-6 8-10 12-13 15-17 19-20
+II-054.02,II-054,W-001,"705,100,1003,484",portrét na parte,13
+II-P01.01,II-P01,G-clensky_prukaz-2,"0,0,1735,2339",obálka skautské legitimace,3-5 8-9
+II-P01.02,II-P01,G-clensky_prukaz-2,"518,798,1269,1641",skautská lilie s hlavou ve štítu,3-5
+II-P01.03,II-P01,G-clensky_prukaz-2,"1069,1228,1414,1592",slepý otisk ve tvaru štítu,3-5
+II-P02.01,II-P02,G-clensky_prukaz-1,"1248,0,2522,1691",pravá strana legitimace,5-8 11-12 16-18 21-23 27-29 32 36 39
+II-P02.02,II-P02,G-clensky_prukaz-1,"1300,778,1847,1057",první půlletní známka pro rok 1922,16-18
+II-P02.03,II-P02,G-clensky_prukaz-1,"1872,794,2479,1089",druhá půlletní známka pro rok 1922,21-23
+II-P02.04,II-P02,G-clensky_prukaz-1,"1305,1050,1854,1332",první půlletní známka pro rok 1923,27-29
+II-P03.01,II-P03,G-clensky_prukaz-3,"0,0,1889,2462",členský průkaz a okraj protější strany,4-6 8 11-12 15 17-18 20
+II-P03.02,II-P03,G-clensky_prukaz-3,"119,65,1396,1347",portrét na průkazu,4-6
+II-P03.03,II-P03,G-clensky_prukaz-3,"1076,0,1860,664",otisk razítka vpravo nahoře,8
+II-P03.04,II-P03,G-clensky_prukaz-3,"0,733,723,1517",otisk razítka vlevo na fotografii,8
+II-P03.05,II-P03,G-clensky_prukaz-3,"402,1676,1176,2423",otisk razítka pod fotografií,8 11
+II-P04.01,II-P04,G-clensky_prukaz-4,"0,0,1786,2759",tištěné výroky a údaje na průkazu,3-8
+II-P05.01,II-P05,G-hazena-1,"0,1347,1814,2664",levá strana dvoustrany s nápisem,3-6
+II-P05.02,II-P05,G-hazena-1,"0,0,1814,1355",barevná kresba hráče s míčem na pravé straně,3-6
+II-P06.01,II-P06,G-hazena-2,"0,0,2478,1794",skupinová fotografie na hřišti,
+II-P07.01,II-P07,G-hazena-3,"0,0,2796,1920",skupinová fotografie před brankou,
+II-P08.01,II-P08,G-hazena-5,"0,0,1798,1052",pohled na zasněženou tribunu,4-5
+II-P08.02,II-P08,G-hazena-5,"279,644,1326,916",zasněžená tabule před tribunou,4-5
+II-P08.03,II-P08,G-hazena-5,"0,1146,1798,2502",pohled z tribuny,
+II-P08.04,II-P08,G-hazena-5,"0,2829,1798,4042",boční stěna budovy,
+II-P09.01,II-P09,G-hazena-6,"0,0,1804,3812",dvousloupcový výstřižek s podtrženými mezititulky,4-22 24-25
+II-P10.01,II-P10,G-hazena-7,"0,0,1789,1592",třísloupcový výstřižek s červeně podtrženým nadpisem,4-13
+II-P11.01,II-P11,G-hazena-9,"141,125,2211,1431",skupinová fotografie družstva s míči,3-5
+II-P12.01,II-P12,G-sokolsky_den-sokolsky_den_1,"0,0,1920,1577",fotografie ze hřiště s brankou,6 9-10 13
+II-P12.02,II-P12,G-sokolsky_den-sokolsky_den_1,"541,424,616,508",klubový znak na modrém tričku,6
+II-P12.03,II-P12,G-sokolsky_den-sokolsky_den_1,"840,450,997,615",sokolský znak na mantinelu,
+II-P12.04,II-P12,G-sokolsky_den-sokolsky_den_1,"1089,701,1240,856",znak na světlemodrém dresu,9-10
+II-P12.05,II-P12,G-sokolsky_den-sokolsky_den_1,"1321,745,1448,915",znak s nápisem PORUBA na žlutém dresu,13
+II-P13.01,II-P13,C-001,"0,0,2743,2526",skupinová fotografie na tenisovém kurtu,6 8 10 13 15-16 19-20 23-24
+II-P13.02,II-P13,C-001,"1459,942,1700,1114",tiskovina v ruce jednoho z mužů,15-16
+II-P13.03,II-P13,C-001,"1557,985,1616,1027",vyobrazení sokolovny ve středním sloupci tiskoviny,15
+II-P13.04,II-P13,C-001,"1973,868,2173,959",nápis ŠAMPION Z PORUBY na tričku,19-20
+II-P13.05,II-P13,C-001,"2364,829,2489,951",část znaku s tenisovou raketou na bílém tričku,23-24
+II-P13.06,II-P13,C-001,"0,421,235,786",dva nápisy na levém okraji plachet,6 10
+II-P13.07,II-P13,C-001,"1332,318,2743,619",oválná značka a nápis na plachtě za muži,8
+II-P13.08,II-P13,C-001,"271,850,405,945",nápis na modrém tričku vlevo,13
+II-P14.01,II-P14,C-004,"0,0,2384,1878",fotografie dvou sedících mužů u kurtu,6-7 10 12
+II-P14.02,II-P14,C-004,"745,449,858,560",částečně zakrytý znak se zkříženými raketami,6-7
+II-P14.03,II-P14,C-004,"1186,0,2384,231",spodní části znaků na plachtě u horního okraje,10
+II-P14.04,II-P14,C-004,"1138,465,1703,929",dvě písmena na rubu plachty mezi sedícími muži,12
+II-P15.01,II-P15,C-014,"0,0,2484,3520",fotografie dvou mužů s pohárky u sítě,6-9 12 15-16
+II-P15.02,II-P15,C-014,"917,584,1154,848",znak HC RT TORAX PORUBA na plachtě za kurtem,6-9
+II-P15.03,II-P15,C-014,"1247,593,1569,859",nápis na plachtě mezi oběma muži,12
+II-P15.04,II-P15,C-014,"2015,631,2306,885",opakování nápisu a znaku při pravém okraji,15-16
+II-P16.01,II-P16,F-014,"151,96,794,1009",polský diplom s pohárem,4-9 11-15 17-21
+II-P16.02,II-P16,F-014,"162,205,486,980",pohár na diplomu,5-8
+II-P16.03,II-P16,F-014,"353,866,484,923",otisk vlevo,11-15
+II-P16.04,II-P16,F-014,"600,864,732,955",otisk vpravo s podpisem,17-21
+II-P16.05,II-P16,F-014,"978,80,1629,1005",diplom s hráčkou ve výskoku,23-34
+II-P16.06,II-P16,F-014,"1026,233,1329,584",silueta hráčky,23-24 26-30
+II-P16.07,II-P16,F-014,"1398,148,1597,340",znak B98,25
+II-P16.08,II-P16,F-014,"1049,756,1317,975",Mikuláš s čertem a andělem,30
+II-P16.09,II-P16,F-014,"1381,781,1541,885",značka DDM Bohumín,31-32
+II-P16.10,II-P16,F-014,"1390,879,1532,950",značka fontana na diplomu,33
+II-P16.11,II-P16,F-014,"1943,63,2656,1007",diplom za druhé místo,36-46
+II-P16.12,II-P16,F-014,"1953,68,2156,263",znak na diplomu družstva A,37
+II-P16.13,II-P16,F-014,"2719,89,3467,1067",diplom za desáté místo,48-58
+II-P16.14,II-P16,F-014,"2770,90,2968,271",znak na diplomu družstva B,49
+II-P16.15,II-P16,F-014,"58,1026,680,1912",diplom s postavami hráčů,60-64
+II-P16.16,II-P16,F-014,"112,1261,646,1597",házenkář s míčem a siluety hráčů na diplomu ITS CUP,61-64
+II-P16.17,II-P16,F-014,"787,1037,1438,1926",diplom za osmé místo,66-78
+II-P16.18,II-P16,F-014,"861,1170,1045,1237",znak krajského svazu házené,69
+II-P16.19,II-P16,F-014,"1212,1188,1379,1247",znak beach HANDBALL,70
+II-P16.20,II-P16,F-014,"884,1610,1350,1833",výjevy z utkání ve spodní části diplomu,72-78
+II-P16.21,II-P16,F-014,"948,1826,1236,1888",česká a slovenská vlajka na diplomu ŠPUNTI NA PÍSKU,72 78
+II-P16.22,II-P16,F-014,"1483,1044,1959,1527",fotografie dvou žen s lízátky,80
+II-P16.23,II-P16,F-014,"1648,1254,1907,1555",medaile přes fotografii,81-82
+II-P16.24,II-P16,F-014,"2024,1064,2703,1978",diplom s červeným rámečkem,84-92
+II-P16.25,II-P16,F-014,"2188,1502,2467,1910",postava s míčem pod nápisem pro družstvo,87-89
+II-P16.26,II-P16,F-014,"2282,1799,2422,1930",červený znak házené na diplomu za páté místo,91
+II-P16.27,II-P16,F-014,"2767,1084,3511,2046",diplom s fotografií,94-98 100 102-103
+II-P16.28,II-P16,F-014,"2945,1386,3347,1693",družstvo před brankou na diplomu,95-98 102-103
+II-P16.29,II-P16,F-014,"2847,1715,3012,1819",silueta hráče v číslici nula na diplomu POLANKA CUP,98
+II-P16.30,II-P16,F-014,"2770,1678,3492,1896",pás se znaky partnerů,100
+II-P16.31,II-P16,F-014,"3100,1754,3165,1807",postava před brankou v pásu se znaky partnerů,100
+II-P16.32,II-P16,F-014,"227,1957,1084,2595",diplom družstva A,105-114
+II-P16.33,II-P16,F-014,"859,2350,1063,2563",kulatý znak na diplomu družstva A,114
+II-P16.34,II-P16,F-014,"1220,1953,2155,2634",kresba hřiště s hráči,116
+II-P16.35,II-P16,F-014,"2212,2002,3199,2679",diplom družstva B,118-127
+II-P16.36,II-P16,F-014,"2913,2442,3132,2657",kulatý znak na diplomu družstva B,127
+II-P17.01,II-P17,F-015,"0,0,2185,3191",náborový leták,3-25 27 29-30 32 34
+II-P17.02,II-P17,F-015,"186,160,688,585",znak se štírem,3-4
+II-P17.03,II-P17,F-015,"0,429,1392,2482",světlá kresba pod nadpisem a rozpisem tréninků,4-22 32
+II-P17.04,II-P17,F-015,"868,635,2185,2477",hráč s florbalkou,3-6 34
+II-P17.05,II-P17,F-015,"1495,1197,1769,1508",znak na dresu hráče,34
+II-P18.01,II-P18,F-016,"21,0,354,771",pohár vlevo nahoře bez viditelného nápisu,
+II-P18.02,II-P18,F-016,"662,94,888,798",pohár uprostřed na první polici,4-7
+II-P18.03,II-P18,F-016,"736,366,843,478",znak s hráčem před brankou na poháru POLANKA CUP,4-7
+II-P18.04,II-P18,F-016,"1197,0,1450,802",pohár vpravo na první polici,9-12
+II-P18.05,II-P18,F-016,"34,892,357,1690",první pohár na druhé polici,14-16
+II-P18.06,II-P18,F-016,"469,915,687,1693",druhý pohár na druhé polici,18-21
+II-P18.07,II-P18,F-016,"817,936,1076,1694",třetí pohár na druhé polici,23-26
+II-P18.08,II-P18,F-016,"887,945,1050,1120",medailon s hráčem na poháru za první místo v Severomoravské lize,23-26
+II-P18.09,II-P18,F-016,"1170,829,1450,1700",čtvrtý pohár na druhé polici,28-31
+II-P18.10,II-P18,F-016,"5,1713,362,2904",první pohár na třetí polici,33-35
+II-P18.11,II-P18,F-016,"384,1715,755,2906",druhý pohár na třetí polici,37-40
+II-P18.12,II-P18,F-016,"468,2266,659,2497",číslice 1 ve věnci na poháru s boxerem,37
+II-P18.13,II-P18,F-016,"773,1803,1147,2910",třetí pohár na třetí polici,42-46
+II-P18.14,II-P18,F-016,"830,2783,897,2830",hráč s míčem a písmena na slovenském štítku,46
+II-P18.15,II-P18,F-016,"1174,1799,1450,2914",čtvrtý pohár na třetí polici,48-50
+II-P18.16,II-P18,F-016,"0,2892,211,3323",první pohár na čtvrté polici,52-54
+II-P18.17,II-P18,F-016,"45,2904,179,3056",znak na červeném kotouči za hranou police,52-54
+II-P18.18,II-P18,F-016,"327,2892,619,3315",druhý pohár na čtvrté polici,56-58
+II-P18.19,II-P18,F-016,"494,3267,533,3301",znak napravo od nápisu Hlučín,56-58
+II-P18.20,II-P18,F-016,"841,2895,1068,3318",třetí pohár na čtvrté polici,60-61
+II-P18.21,II-P18,F-016,"1199,2895,1444,3318",čtvrtý pohár na čtvrté polici,63-66
+II-P18.22,II-P18,F-016,"126,3323,373,3908",levý pohár v poslední řadě s uříznutým štítkem,
+II-P18.23,II-P18,F-016,"582,3332,842,3908",prostřední pohár v poslední řadě,68-69
+II-P18.24,II-P18,F-016,"1074,3331,1287,3908",pravý pohár v poslední řadě,71-74
