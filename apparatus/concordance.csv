@@ -1,0 +1,683 @@
+scan_id,page_id,relation
+C-001,II-P13,předloha
+C-002,II-015,další záběr
+C-003,II-016,další záběr
+C-004,II-P14,předloha
+C-005,II-017,další záběr
+C-006,II-026,detail
+C-007,II-013,další záběr
+C-008,II-014,další záběr
+C-009,II-016,další záběr
+C-010,II-013,další záběr
+C-011,II-014,další záběr
+C-012,II-012,další záběr
+C-013,II-012,další záběr
+C-014,II-P15,předloha
+C-015,II-P14,shodný s C-004
+C-016,II-029,další záběr
+C-017,II-030,další záběr
+C-018,II-032,detail
+C-019,II-023,další záběr
+C-020,II-024,další záběr
+C-021,II-025,další záběr
+C-022,II-026,další záběr
+C-023,II-027,další záběr
+C-024,II-028,další záběr
+C-025,II-031,další záběr
+C-026,II-P15,shodný s C-014
+C-027,II-P14,shodný s C-004
+C-028,II-P13,shodný s C-001
+C-029,II-P14,shodný s C-004
+C-030,II-026,další záběr
+C-031,II-027,další záběr
+C-032,II-032,shodný s C-018
+C-033,II-029,další záběr
+C-034,II-028,další záběr
+C-035,II-024,další záběr
+C-036,II-031,předloha
+C-037,II-026,shodný s C-006
+C-038,II-025,shodný s C-021
+C-039,II-023,shodný s C-019
+C-040,II-030,další záběr
+F-001,II-040,stav před nalepením výstřižku z PRIO
+F-002,II-039,stav s odkrytým pokladním dokladem
+F-003,II-038,další záběr
+F-004,II-037,další záběr
+F-005,II-036,část nového popisku
+F-006,II-035,stav s doplněnými fotografiemi
+F-007,II-034,další záběr
+F-008,II-032,další záběr
+F-009,II-033,další záběr
+F-010,II-045,další záběr
+F-011,II-043,další záběr
+F-012,II-042,další záběr
+F-013,II-045,shodný s F-010
+F-014,II-P16,předloha
+F-015,II-P17,předloha
+F-016,II-P18,předloha
+G-001,I-001,předloha
+G-002a,I-002,část listu
+G-002b,I-002,část listu
+G-003a,I-003,část listu
+G-003b,I-003,část listu
+G-004a,I-004,část listu
+G-004b,I-004,část listu
+G-005a,I-005,část listu
+G-005b,I-005,část listu
+G-006a,I-006,část listu
+G-006b,I-006,část listu
+G-007a,I-007,část listu
+G-007b,I-007,část listu
+G-008a,I-008,část listu
+G-008b,I-008,část listu
+G-009a,I-009,část listu
+G-009b,I-009,část listu
+G-010a,I-010,část listu
+G-010b,I-010,část listu
+G-011a,I-011,část listu
+G-011b,I-011,část listu
+G-012a,I-012,část listu
+G-012b,I-012,část listu
+G-013a,I-013,část listu
+G-013b,I-013,část listu
+G-014a,I-014,část listu
+G-014b,I-014,část listu
+G-015a,I-015,část listu
+G-015b,I-015,část listu
+G-016a,I-016,část listu
+G-016b,I-016,část listu
+G-017a,I-017,část listu
+G-017b,I-017,část listu
+G-018a,I-018,část listu
+G-018b,I-018,část listu
+G-019a,I-019,část listu
+G-019b,I-019,část listu
+G-020a,I-020,část listu
+G-020b,I-020,část listu
+G-021a,I-021,část listu
+G-021b,I-021,část listu
+G-022a,I-022,část listu
+G-022b,I-022,část listu
+G-023,I-023,další záběr
+G-024a,I-024,část listu
+G-024b,I-024,část listu
+G-025a,I-025,část listu
+G-025b,I-025,část listu
+G-026a,I-026,část listu
+G-026b,I-026,část listu
+G-027a,I-027,část listu
+G-027b,I-027,část listu
+G-028a,I-028,část listu
+G-028b,I-028,část listu
+G-029a,I-029,část listu
+G-029b,I-029,část listu
+G-030a,I-030,část listu
+G-030b,I-030,část listu
+G-031a,I-031,část listu
+G-031b,I-031,část listu
+G-032a,I-032,část listu
+G-032b,I-032,část listu
+G-033a,I-033,část listu
+G-033b,I-033,část listu
+G-034a,I-034,část listu
+G-034b,I-034,část listu
+G-035a,I-035,část listu
+G-035b,I-035,část listu
+G-036a,I-036,část listu
+G-036b,I-036,prázdný okraj
+G-037a,I-037,část listu
+G-037b,I-037,část listu
+G-038a,I-038,část listu
+G-038b,I-038,část listu
+G-039a,I-039,část listu
+G-039b,I-039,část listu
+G-040a,I-040,část listu
+G-040b,I-040,část listu
+G-041b,I-041,část listu
+G-042a,I-042,část listu
+G-042b,I-042,část listu
+G-043a,I-043,část listu
+G-043b,I-043,část listu
+G-044a,I-046,část listu
+G-044b,I-046,část listu
+G-045a,I-047,část listu
+G-045b,I-047,část listu
+G-046a,I-048,část listu
+G-046b,I-048,část listu
+G-047a,I-049,část listu
+G-047b,I-049,část listu
+G-048a,I-050,část listu
+G-048b,I-050,část listu
+G-049a,I-051,část listu
+G-049b,I-051,část listu
+G-050a,I-052,část listu
+G-050b,I-052,část listu
+G-051a,I-053,část listu
+G-051b,I-053,část listu
+G-052a,I-054,část listu
+G-052b,I-054,část listu
+G-053a,I-055,část listu
+G-053b,I-055,část listu
+G-054a,I-056,část listu
+G-054b,I-056,část listu
+G-055a,I-057,část listu
+G-055b,I-057,část listu
+G-056a,I-058,část listu
+G-056b,I-058,část listu
+G-057a,I-059,část listu
+G-057b,I-059,část listu
+G-058a,I-060,část listu
+G-058b,I-060,část listu
+G-059a,I-061,část listu
+G-059b,I-061,část listu
+G-060a,I-062,část listu
+G-060b,I-062,část listu
+G-061a,I-063,část listu
+G-061b,I-063,část listu
+G-062a,I-064,část listu
+G-062b,I-064,prázdný okraj
+G-063a,I-065,část listu
+G-063b,I-065,část listu
+G-064a,I-066,část listu
+G-065a,I-067,část listu
+G-065b,I-067,část listu
+G-066a,I-068,část listu
+G-066b,I-068,část listu
+G-067a,I-069,část listu
+G-067b,I-069,část listu
+G-068a,I-070,část listu
+G-068b,I-070,část listu
+G-069a,I-071,část listu
+G-069b,I-071,část listu
+G-070a,I-072,část listu
+G-070b,I-072,část listu
+G-071a,I-073,část listu
+G-071b,I-073,prázdný okraj
+G-072a,I-074,část listu
+G-072b,I-074,část listu
+G-073a,I-075,část listu
+G-073b,I-075,prázdný okraj
+G-074a,I-076,část listu
+G-074b,I-076,prázdný okraj
+G-075a,I-077,část listu
+G-075b,I-077,část listu
+G-076a,I-078,část listu
+G-076b,I-078,část listu
+G-077a,I-079,část listu
+G-077b,I-079,část listu
+G-078a,I-080,část listu
+G-078b,I-080,prázdný okraj
+G-079a,I-081,část listu
+G-079b,I-081,část listu
+G-080a,I-082,část listu
+G-080b,I-082,část listu
+G-081a,I-083,část listu
+G-081b,I-083,část listu
+G-082a,I-084,část listu
+G-082b,I-084,část listu
+G-083a,I-085,část listu
+G-083b,I-085,část listu
+G-084a,I-086,část listu
+G-084b,I-086,část listu
+G-085a,I-087,část listu
+G-085b,I-087,část listu
+G-086a,I-088,část listu
+G-087a,I-089,část listu
+G-087b,I-089,část listu
+G-088a,I-090,část listu
+G-088b,I-090,část listu
+G-089a,I-091,část listu
+G-089b,I-091,část listu
+G-090a,I-092,část listu
+G-090b,I-092,část listu
+G-091a,I-093,část listu
+G-092a,I-094,část listu
+G-092b,I-094,část listu
+G-093a,I-095,část listu
+G-093b,I-095,část listu
+G-094a,I-096,část listu
+G-094b,I-096,část listu
+G-095a,I-097,část listu
+G-095b,I-097,část listu
+G-096a,I-098,část listu
+G-096b,I-098,část listu
+G-097a,I-099,část listu
+G-097b,I-099,část listu
+G-098a,I-100,část listu
+G-098b,I-100,část listu
+G-099a,I-101,část listu
+G-099b,I-101,část listu
+G-100a,I-102,část listu
+G-101a,I-103,část listu
+G-102a,I-104,část listu
+G-102b,I-104,část listu
+G-103a,I-105,část listu
+G-103b,I-105,část listu
+G-104a,I-106,část listu
+G-104b,I-106,část listu
+G-105a,I-107,část listu
+G-105b,I-107,část listu
+G-106a,I-108,část listu
+G-106b,I-108,část listu
+G-107a,I-109,část listu
+G-107b,I-109,část listu
+G-108a,I-110,část listu
+G-108b,I-110,část listu
+G-109a,I-111,část listu
+G-109b,I-111,část listu
+G-110a,I-112,část listu
+G-110b,I-112,část listu
+G-111a,I-113,část listu
+G-111b,I-113,část listu
+G-112a,I-114,část listu
+G-113a,I-115,část listu
+G-113b,I-115,část listu
+G-114a,I-116,část listu
+G-114b,I-116,část listu
+G-115a,I-117,část listu
+G-115b,I-117,část listu
+G-116a,I-142,shodný s G-140a
+G-116b,I-118,část listu
+G-117a,I-119,část listu
+G-117b,I-119,část listu
+G-118a,I-120,část listu
+G-118b,I-120,část listu
+G-119a,I-121,část listu
+G-120a,I-122,část listu
+G-120b,I-122,část listu
+G-121a,I-123,část listu
+G-121b,I-123,část listu
+G-122a,I-124,část listu
+G-122b,I-124,část listu
+G-123a,I-125,část listu
+G-123b,I-125,část listu
+G-124a,I-126,část listu
+G-124b,I-126,část listu
+G-125a,I-127,část listu
+G-126a,I-128,část listu
+G-126b,I-128,část listu
+G-127a,I-129,část listu
+G-127b,I-129,část listu
+G-128a,I-130,část listu
+G-128b,I-130,část listu
+G-129a,I-131,část listu
+G-129b,I-131,část listu
+G-130a,I-132,část listu
+G-130b,I-132,část listu
+G-131a,I-133,část listu
+G-131b,I-133,část listu
+G-132a,I-134,část listu
+G-133a,I-135,část listu
+G-133b,I-135,část listu
+G-134a,I-136,část listu
+G-134b,I-136,část listu
+G-135a,I-137,část listu
+G-135b,I-137,část listu
+G-136a,I-138,část listu
+G-136b,I-138,část listu
+G-137a,I-139,část listu
+G-137b,I-139,část listu
+G-138a,I-140,část listu
+G-138b,I-140,část listu
+G-139a,I-141,část listu
+G-139b,I-141,část listu
+G-140a,I-142,část listu
+G-140b,I-142,část listu
+G-141a,I-143,část listu
+G-141b,I-143,část listu
+G-142a,I-144,část listu
+G-142b,I-144,část listu
+G-143a,I-145,část listu
+G-143b,I-145,část listu
+G-144a,I-146,část listu
+G-144b,I-146,část listu
+G-145a,I-147,část listu
+G-145b,I-147,část listu
+G-146a,I-148,část listu
+G-147a,I-149,část listu
+G-147b,I-149,část listu
+G-148a,I-150,část listu
+G-148b,I-150,část listu
+G-149a,I-151,část listu
+G-149b,I-151,část listu
+G-150a,I-152,část listu
+G-150b,I-152,část listu
+G-151a,I-153,část listu
+G-151b,I-153,část listu
+G-152a,I-154,část listu
+G-152b,I-154,část listu
+G-153a,I-155,část listu
+G-153b,I-155,část listu
+G-154a,I-156,část listu
+G-154b,I-156,část listu
+G-155a,I-157,část listu
+G-155b,I-157,část listu
+G-156a,I-158,list bez stvrzenky
+G-157a,I-159,část listu
+G-157b,I-159,část listu
+G-158a,I-159a,předloha
+G-159a,I-160,část listu
+G-159b,I-160,část listu
+G-160a,I-161,část listu
+G-160b,I-161,část listu
+G-161a,I-162,část listu
+G-161b,I-162,část listu
+G-162a,I-163,část listu
+G-162b,I-163,část listu
+G-163a,I-164,část listu
+G-164a,I-158,stvrzenka na dolní části listu
+G-clensky_prukaz-1,II-P02,předloha
+G-clensky_prukaz-2,II-P01,předloha
+G-clensky_prukaz-3,II-P03,předloha
+G-clensky_prukaz-4,II-P04,předloha
+G-cover,I-001,shodný s G-001
+G-dokonceni-1,II-023,shodný s C-019
+G-dokonceni-2,II-024,shodný s C-020
+G-dokonceni-3,II-025,shodný s C-021
+G-dokonceni-4,II-026,shodný s C-030
+G-dokonceni-5,II-027,shodný s C-031
+G-dokonceni-6,II-028,shodný s C-034
+G-dokonceni-7,II-031,shodný s C-036
+G-hazena-1,II-P05,předloha
+G-hazena-2,II-P06,předloha
+G-hazena-3,II-P07,předloha
+G-hazena-4,II-019,portrét
+G-hazena-5,II-P08,předloha
+G-hazena-6,II-P09,předloha
+G-hazena-7,II-P10,předloha
+G-hazena-8,,"snímek webu, mimo pramenný přepis"
+G-hazena-9,II-P11,předloha
+G-hokejbal-hokejbal_1,II-012,shodný s C-012
+G-hokejbal-hokejbal_2,II-013,shodný s C-007
+G-hokejbal-hokejbal_3,II-014,další záběr
+G-hokejbal-hokejbal_4,II-015,další záběr
+G-hokejbal-hokejbal_5,II-016,další záběr
+G-hokejbal-hokejbal_6,II-017,další záběr
+G-sokolsky_den-sokolsky_den_1,II-P12,předloha
+G-sokolsky_den-sokolsky_den_2,II-021,"výřez na listu, samostatný snímek má časový údaj"
+G-uvodni_slovo-1,II-001,další záběr
+G-uvodni_slovo-2,II-002,další záběr
+G-uvodni_slovo-3,II-003,další záběr
+G-vyber_rodinna_kronika-jednak_take_proto,II-007,předloha
+G-vyber_rodinna_kronika-nasi_cinnost,II-007b,předloha
+G-vyber_rodinna_kronika-po_dlouhe_a_take,I-109,"další záběr, úryvek též na II-008"
+G-vyber_rodinna_kronika-spolku,II-006a,předloha
+G-vyber_rodinna_kronika-ukazali,II-007c,předloha
+G-vyber_rodinna_kronika-v_porube_jsem_prebral,II-006,předloha
+G-vyber_rodinna_kronika-v_sokolu,II-006b,předloha
+G-vyber_rodinna_kronika-ze_svinova,II-007a,předloha
+G-vyber_rodinna_kronika-zvlast,II-008,snímek vloženého rukopisu
+K1-001,II-021,další záběr
+K1-002,II-024,další záběr
+K1-003,II-025,další záběr
+K1-004,II-026,další záběr
+K1-005,II-027,další záběr
+K1-006,II-028,další záběr
+K1-007,II-029,další záběr
+K1-008,II-030,další záběr
+K1-009,II-031,další záběr
+K1-010,II-032,další záběr
+K1-011,II-033,další záběr
+K1-012,II-034,další záběr
+K1-013,II-035,předloha
+K1-014,II-036,předloha
+K1-015,II-037,předloha
+K1-016,II-038,předloha
+K1-017,II-039,předloha
+K1-018,II-040,předloha
+K1-019,II-041,předloha
+K1-020,II-042,předloha
+K1-021,II-043,předloha
+K1-022,II-044,předloha
+K1-023,II-045,předloha
+K1-024,II-046,předloha
+K2-001,II-047,předloha
+K2-002,II-048,předloha
+K2-003,II-049,předloha
+K2-004,II-050,předloha
+K2-005,II-051,předloha
+K2-006,II-052,předloha
+K2-007,II-053,předloha
+M-001,II-001,předloha
+M-002,II-002,předloha
+M-003,II-003,předloha
+M-004,II-004,předloha
+M-005,II-005,předloha
+M-006,II-006,fotokopie v kronice
+M-007,II-007,fotokopie v kronice
+M-008,II-008,předloha
+M-009,II-009,předloha
+M-010,II-010,předloha
+M-011,II-011,předloha
+M-012,II-012,předloha
+M-013,II-013,předloha
+M-014,II-014,předloha
+M-015,II-015,předloha
+M-016,II-016,předloha
+M-017,II-017,předloha
+M-018,II-018,předloha
+M-019,II-019,předloha
+M-020,II-020,předloha
+M-021,II-021,předloha
+M-022,II-022,předloha
+M-023,II-023,předloha
+M-024,II-024,předloha
+M-025,II-025,předloha
+M-026,II-026,předloha
+M-027,II-027,předloha
+M-028,II-028,předloha
+M-029,II-029,předloha
+M-030,II-030,předloha
+M-031,II-031,další záběr
+M-032,II-032,předloha
+M-033,II-033,předloha
+M-034,II-034,předloha
+M-035,II-035,starší stav listu
+M-036,II-036,starší stav listu
+N01-001,I-002,předloha
+N01-002,I-003,předloha
+N01-003,I-004,předloha
+N01-004,I-005,předloha
+N01-005,I-006,předloha
+N01-006,I-007,předloha
+N01-007,I-008,předloha
+N01-008,I-009,předloha
+N01-009,I-010,předloha
+N01-010,I-011,předloha
+N01-011,I-012,předloha
+N01-012,I-013,předloha
+N01-013,I-014,předloha
+N01-014,I-015,předloha
+N01-015,I-016,předloha
+N01-016,I-017,předloha
+N01-017,I-018,předloha
+N01-018,I-019,předloha
+N01-019,I-020,předloha
+N01-020,I-021,předloha
+N01-021,I-022,předloha
+N01-022,I-023,předloha
+N01-023,I-024,předloha
+N01-024,I-025,předloha
+N02-001,I-026,předloha
+N02-002,I-027,předloha
+N02-003,I-028,předloha
+N02-004,I-029,předloha
+N02-005,I-030,předloha
+N02-006,I-031,předloha
+N02-007,I-032,předloha
+N02-008,I-033,předloha
+N02-009,I-034,předloha
+N02-010,I-035,předloha
+N02-011,I-036,předloha
+N02-012,I-037,předloha
+N02-013,I-038,předloha
+N02-014,I-039,předloha
+N02-015,I-040,předloha
+N02-016,I-041,předloha
+N02-017,I-042,předloha
+N02-018,I-043,předloha
+N02-019,I-044,předloha
+N02-020,I-045,předloha
+N02-021,I-046,předloha
+N02-022,I-047,předloha
+N02-023,I-048,předloha
+N02-024,I-049,předloha
+N03-001,I-050,předloha
+N03-002,I-051,předloha
+N03-003,I-052,předloha
+N03-004,I-053,předloha
+N03-005,I-054,předloha
+N03-006,I-055,předloha
+N03-007,I-056,předloha
+N03-008,I-057,předloha
+N03-009,I-058,předloha
+N03-010,I-059,předloha
+N03-011,I-060,předloha
+N03-012,I-061,předloha
+N03-013,I-062,předloha
+N03-014,I-063,předloha
+N03-015,I-064,předloha
+N03-016,I-065,předloha
+N03-017,I-066,předloha
+N03-018,I-067,předloha
+N03-019,I-068,předloha
+N03-020,I-069,předloha
+N03-021,I-070,předloha
+N03-022,I-071,předloha
+N03-023,I-072,předloha
+N03-024,I-073,předloha
+N04-001,I-074,předloha
+N04-002,I-075,předloha
+N04-003,I-076,předloha
+N04-004,I-077,předloha
+N04-005,I-078,předloha
+N04-006,I-079,předloha
+N04-007,I-080,předloha
+N04-008,I-081,předloha
+N04-009,I-082,předloha
+N04-010,I-083,předloha
+N04-011,I-084,předloha
+N04-012,I-085,předloha
+N04-013,I-086,předloha
+N04-014,I-087,předloha
+N04-015,I-088,předloha
+N04-016,I-089,předloha
+N04-017,I-090,předloha
+N04-018,I-091,předloha
+N04-019,I-092,předloha
+N04-020,I-093,předloha
+N04-021,I-094,předloha
+N04-022,I-095,předloha
+N04-023,I-096,předloha
+N04-024,I-097,předloha
+N05-001,I-098,předloha
+N05-002,I-099,předloha
+N05-003,I-100,předloha
+N05-004,I-101,předloha
+N05-005,I-102,předloha
+N05-006,I-103,předloha
+N05-007,I-104,předloha
+N05-008,I-105,předloha
+N05-009,I-106,předloha
+N05-010,I-107,předloha
+N05-011,I-108,předloha
+N05-012,I-109,předloha
+N05-013,I-110,předloha
+N05-014,I-111,předloha
+N05-015,I-112,předloha
+N05-016,I-113,předloha
+N05-017,I-114,předloha
+N05-018,I-115,předloha
+N05-019,I-116,předloha
+N05-020,I-117,předloha
+N05-021,I-118,předloha
+N05-022,I-119,předloha
+N05-023,I-120,předloha
+N05-024,I-121,předloha
+N06-001,I-122,předloha
+N06-002,I-123,předloha
+N06-003,I-124,předloha
+N06-004,I-125,předloha
+N06-005,I-126,předloha
+N06-006,I-127,předloha
+N06-007,I-128,předloha
+N06-008,I-129,předloha
+N06-009,I-130,předloha
+N06-010,I-131,předloha
+N06-011,I-132,předloha
+N06-012,I-133,předloha
+N06-013,I-134,předloha
+N06-014,I-135,předloha
+N06-015,I-136,předloha
+N06-016,I-137,předloha
+N06-017,I-138,předloha
+N06-018,I-139,předloha
+N06-019,I-140,předloha
+N06-020,I-141,předloha
+N06-021,I-142,předloha
+N06-022,I-143,předloha
+N06-023,I-144,předloha
+N06-024,I-145,předloha
+N07-001,I-146,předloha
+N07-002,I-147,předloha
+N07-003,I-148,předloha
+N07-004,I-149,předloha
+N07-005,I-150,předloha
+N07-006,I-151,předloha
+N07-007,I-152,předloha
+N07-008,I-153,předloha
+N07-009,I-154,předloha
+N07-010,I-155,předloha
+N07-011,I-156,předloha
+N07-012,I-157,předloha
+N07-013,I-158,předloha
+N07-014,I-159,předloha
+N07-015,I-160,předloha
+N07-016,I-161,předloha
+N07-017,I-162,předloha
+N07-018,I-163,předloha
+N07-019,I-164,předloha
+N07-020,II-001,shodný s M-001
+N07-021,II-002,shodný s M-002
+N07-022,II-003,shodný s M-003
+N07-023,II-004,shodný s M-004
+N07-024,II-005,shodný s M-005
+N08-001,II-006,shodný s M-006
+N08-002,II-007,shodný s M-007
+N08-003,II-008,shodný s M-008
+N09-001,II-009,shodný s M-009
+N09-002,II-010,shodný s M-010
+N09-003,II-011,shodný s M-011
+N10-001,II-012,shodný s M-012
+N10-002,II-013,shodný s M-013
+N10-003,II-014,shodný s M-014
+N10-004,II-015,shodný s M-015
+N10-005,II-016,shodný s M-016
+N10-006,II-017,shodný s M-017
+N10-007,II-018,shodný s M-018
+N10-008,II-019,shodný s M-019
+N10-009,II-020,shodný s M-020
+N10-010,II-021,shodný s M-021
+N10-011,II-022,shodný s M-022
+N10-012,II-023,shodný s M-023
+N10-013,II-024,shodný s M-024
+N10-014,II-025,shodný s M-025
+N10-015,II-026,shodný s M-026
+N10-016,II-027,shodný s M-027
+N10-017,II-028,shodný s M-028
+N10-018,II-029,shodný s M-029
+N10-019,II-030,shodný s M-030
+N10-020,II-031,shodný s M-031
+N10-021,II-032,shodný s M-032
+N10-022,II-033,shodný s M-033
+N10-023,II-034,shodný s M-034
+N10-024,II-035,shodný s M-035
+N11-001,II-036,shodný s M-036
+W-001,II-054,předloha
+Z1-001,II-045,shodný s F-010
+Z1-002,II-043,shodný s F-011
+Z1-003,II-042,shodný s F-012
+Z2-001,II-045,shodný s F-010
+Z2-002,II-P16,shodný s F-014
+Z2-003,II-P17,shodný s F-015
+Z2-004,II-P18,shodný s F-016

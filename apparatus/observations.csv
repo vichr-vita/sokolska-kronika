@@ -1,0 +1,432 @@
+page_id,scan_id,xyxy_px,note
+I-002,N01-001,"1077,2070,1316,2180",Nápis nad okny je nejlépe patrný na prostřední pohlednici. Ve druhé části lze rozlišit „VLASTI SLUŽ“. Na začátku splývají spodní tahy písmen. Diakritika ani znaménko mezi oběma částmi nejsou jisté. Na první a poslední pohlednici je stejný nápis ve zkrácené perspektivě. Přepisuje se jednou. Číslice vpravo dole patří horní pohlednici.
+I-002,N01-001,"2090,1293,2210,1369",Z pětimístného čísla vpravo dole je nejslabší třetí číslice. Její horní část a krátký dolní tah připomínají 9.
+I-003,N01-002,"128,506,828,734",V nadpisu je „Bratrům“ s kroužkem nad u. Obě podtržení pokračují pod celým nadpisem.
+I-005,N01-004,"456,1631,815,1747",Po „Šim“ jsou vedle sebe dvě drobné smyčky a nad nimi oblouček. Konec příjmení není jistý.
+I-005,N01-004,"1230,1515,1926,1762","Název místa je v rukopisu „z Malé Hloty“, s velkým H a následujícím l."
+I-006,N01-005,"0,357,123,448","Vlevo od slov „se stal Jan Dědek“ jsou slabé stopy číslic. Není zřejmé, zda jde o přípis nebo o zbytek smazaného údaje. V řádku je zřetelně 1873."
+I-006,N01-005,"1811,349,2203,493",Čtení „v Prštném“ podporuje tvar „z Prštného“ ve vzpomínce na Jana Dědka na II-006. Háček nad š se v prvním zápisu dotýká tahu t.
+I-007,N01-006,"41,965,194,2115",Dvakrát podtržená značka V stojí v levém okraji vedle pokladníka a náčelníka.
+I-009,N01-008,"211,384,1008,564",Před slovem „koně“ je koncové písmeno přepsané. Nad posledním tahem je patrná tečka.
+I-010,N01-009,"1735,131,2248,331","V názvu časopisu „Radhošt“ je háček jen nad š, za koncovým t není značka."
+I-010,N01-009,"1565,1003,2051,1203",V názvu firmy je počáteční Z bez háčku. Stejný horní tah má Z ve jméně Zdražila na I-005.
+I-010,N01-009,"2196,1889,2602,2086",Počáteční d ve slovech „deputace“ a „drama“ má horní smyčku. Pisatel ji používá i uvnitř slova „odešel“ a na konci jména Sigmund na I-013.
+I-013,N01-012,"1572,1145,2060,1302","Příjmení Miřijovský má při první zmínce o klempíři tečku nad prvním i, háček, další tečku nad i a tečku nad j. V seznamu ve spodní části téhož listu je napsáno znovu."
+I-013,N01-012,"943,2875,1444,3044",Pod jménem Josef Tichý je podruhé zapsán Jan Miřijovský z Klimkovic.
+I-013,N01-012,"1421,1326,2216,1502",U přeložení br. Josefa Uherka je „do Přívozu“. Stejný začátek slova má „v Přívoze“ v prvním řádku. Závěr zápisu je vidět i na G-013a.
+I-015,N01-014,"112,2573,1101,2750",V řádku po „hudebních kvartet“ je „orkestrových čísel“.
+I-016,N01-015,"676,291,1271,416",Na začátku druhého řádku je zřetelné „některé písně“. Ve slově „dirigenta“ jsou dvě tečky nad řádkem a spodní smyčka u g. Počáteční malé d se shoduje s tvarem ve slově „daroval“ na I-013. Velké D ve zkratce Dr u jména Moravec na tomto listu má odlišný náběh.
+I-017,N01-016,"1550,3381,2399,3603",Přívlastek „ctižádostivý“ u Rudolfa Hilla se opakuje v ženském rodě ve vzpomínce na II-006b.
+I-020,G-020a,"142,55,194,88",Na začátku stránky je římská číslice ohraničená dvěma čarami. Pravé rameno V je výraznější na snímku G-020a.
+I-020,N01-019,"2306,3300,2779,3475",Po počátečním Po má následující písmeno otevřený oblouček a spodní smyčku jako z ve slovech „zakoupen“ a „zednický“. Písmeno g ve slově „vagon“ na stejném řádku má horní očko uzavřené. Ze dvou teček na konci slova leží horní šikmo nad i jako ve slově „práci“ o několik řádků níž. Dolní čtu jako tečku za větou. Nelze vyloučit dvojtečku.
+I-020,N01-019,"1632,3882,2114,4031",U sklenářské práce lze rozlišit šest písmen příjmení Budora. Za rovným d následuje uzavřené o.
+I-021,N01-020,"1833,2959,2448,3154",V příjmení za slovy „župu Palackého br.“ je za Be tmavá skvrna. Vysoký tah před k připomíná také d ve zkratce „Ad.“ nahoře na listu. Ani na G-021b nelze písmeno rozlišit. Na konci jsou dvě p se samostatnými dolními tahy.
+I-022,N01-021,"1615,2222,2055,2375",V příjmení „Karáska“ je počáteční ozdobné K shodné s K ve slově „Kateřinkách“ na předchozím řádku.
+I-022,N01-021,"410,698,765,862",Ve jméně dodavatele „Vindyš“ je zřetelný háček nad š. Nad y není čárka ani na snímku G-022a.
+I-025,N01-024,"817,3172,1159,3313",V bodě 3 je datum „7. a 8. září“ vepsané nad řádek. V přepisu stojí u značky pro vložení.
+I-025,N01-024,"378,1567,798,1702",Ve slově „nedostaly“ je d s krátkou horní smyčkou. Stejné napojení smyčky na sousední písmena je o tři řádky výš ve slově „jednáno“.
+I-026,N02-001,"938,451,1228,542",V obratu „Pro nářadí“ je smyčka u d nižší než v následujícím slově „do“. Na smyčku navazuje samostatný spodní tah s čárkou nad ním.
+I-026,N02-001,"1068,1430,1419,1537","Oblouček za posledním t může být háček jako na I-033 (čtení „Závěť“ bez koncových uvozovek), nebo uzavírací uvozovky jako za názvem „Věno“ (čtení „Závět“). Další znaménko na řádku není."
+I-028,N02-003,"390,1683,1215,2223",Ve slovech „dcera“ a „drama“ má d stejnou horní smyčku jako uvnitř slova „kalendář“ v bodě 6 a na začátku slova „dopisů“ na I-027.
+I-029,N02-004,"314,1104,800,1252",Nad koncem slova „Členy“ je křížek. Poznámka k němu na listu není.
+I-029,N02-004,"807,1690,2113,1893",Počáteční písmeno v příjmení Gelnar lze porovnat s řádkem „Jan Gelnar“ na I-076 a se jménem Arnošt Gelnar na I-053.
+I-030,N02-005,"974,3043,1754,3180",Jméno „a Arnošt Chamrad z Hrabyně“ je vepsáno nad řádek za slovem „housle“.
+I-030,N02-005,"211,2077,2091,2313",U názvu přednášky „Čeho dbáti při cvičení sokolském“ chybí v rukopise uzavírací uvozovky.
+I-030,N02-005,"550,2451,1493,2587",V názvu hry je vidět háček nad č a čárka nad posledním í. Ve jméně „Luděka“ za zkratkou „Archl.“ je háček posunutý doprava.
+I-030,N02-005,"1266,520,1604,630",V údaji „½9–½10“ je druhý čas přepsán. Pod nulou zůstává patrný dlouhý spodní tah původní číslice.
+I-031,N02-006,"1841,1719,2212,1933",U jména firmy „Vojtěch Kajš“ patří druhý vysoký tah k písmenu K. Stejný tvar má K v příjmení Kostřica na tomto listu a ve jméně Krejčí na I-026. Po K následuje rovnou a.
+I-033,N02-008,"740,305,1120,451",V řádku ze 4. června je název Závěť bez uvozovek. Za písmenem t je nahoře háček a dole čárka. Srov. I-026.
+I-035,N02-010,"159,2285,2554,2901","V prvním zápisu je dodatečně vepsáno „jím“, ve třetím „tělo a“. Za slovem „duši“ už není uzavírací uvozovka."
+I-035,N02-010,"503,1420,1390,1647",V „Měl-li chut“ chybí u t háček v obou snímcích. Mezi „pro“ a „ně“ na dalším řádku je vodorovná čárka.
+I-036,N02-011,"373,310,963,440",Před slovem „fraška“ je přeškrtnutá značka pro uvozovky. Další uvozovky stojí za tímto slovem.
+I-038,N02-013,"445,1040,912,1201","V nadpisu je nad prvním a ve slově „vzdělávací“ slabá čárka. Jiné stránky mají podobu „vzdělavací“, například I-035, I-045 a I-086."
+I-038,N02-013,"943,1332,1505,1430",V titulu hry ze 7. dubna jsou zřetelné dvě sousední spodní smyčky g a tečka nad následujícím i. Před nimi je po v patrná dvojice krátkých tahů u. V celém slově je jediná tečka nad i.
+I-041,N02-016,"107,2282,378,2435",Podtržené datum „30/12. 1910“ je na levém okraji u řádku „a do uprázdněné místnosti“.
+I-042,N02-017,"1193,2403,1548,2536",V roku 1908 je třetí číslice přepsaná silnějším tahem.
+I-044,N02-019,"1598,2076,2292,2284",Slova „pro obec“ jsou dopsána nad řádkem mezi „ji“ a „příznivě“.
+I-045,N02-020,"122,206,2512,740",V zápisu pro rok 1909 se věta z předchozího listu uzavírá údajem o rozhodnutí ze dne 9. ledna 1911. Rukopis dále uvádí „Naše devítileté úsilí“.
+I-046,N02-021,"397,3275,1109,3407",V údaji o počtu posluchačů je mezi číslem 20 a slovem „členů“ čárka.
+I-051,N03-002,"812,2531,1438,2637",U ceny přístavby stojí „stala 11.000 K.“ bez čárky nad a. Stejně je tomu na snímku G-049a.
+I-054,N03-005,"746,3370,2037,4008",Výstřižek končí neúplným slovem „Představe-“. Totéž je vidět na G-052b. Červenou poznámku vpravo lze číst po otočení obou snímků doprava.
+I-054,N03-005,"425,622,1724,1167","V seznamu je „Miloslava Bártová“, v řádku o cvičení „Mil. Bartová“."
+I-055,N03-006,"1380,750,1812,904",Za jménem náčelníka je slabším písmem připsáno „nám. Figalla“.
+I-056,N03-007,"1338,2528,1485,3774",Na pravém okraji je červeně připsán název listu a datum. Na G-054b je přípis zřetelnější. Nejisté zůstává číslo dne.
+I-056,G-054b,"392,273,446,427",Číslo dne je slabě červené a zčásti se spojuje s lomítkem. Pro čtení data je třeba otočit výřez o 90° doprava.
+I-056,N03-007,"1356,2470,1488,3158",Za rokem 1913 je šikmá čárka pod účařím. Její tvar i poloha se liší od tečky za číslem měsíce. Pravý okraj výstřižku je po otočení dole.
+I-058,N03-009,"292,2554,866,2671",Ve slově „mobilisací“ má s stejný spodní oblouček jako ve slově „dosavadnímu“ o několik řádků výše.
+I-061,N03-012,"1622,3015,1928,3150",Těsně u dolního tahu y ve slově „památky“ je drobný bod. Nečtu jej jako konec věty. Text pokračuje slovy „české slávy.“
+I-062,N03-013,"1943,143,2399,367","U roku příchodu Václava Dvořáka je poslední číslice přepsaná. Horní oblouk a dlouhý spodní tah se podobají druhé číslici, proto čtu spíše 9. Možná je i 7. Na rozdíl od sedmičky v „27. 8. 1894“ není na N03-013 ani G-060a zřetelná příčka."
+I-062,N03-013,"1187,2997,1854,3135",V názvu hry „Dvě jízvy“ je nad druhým písmenem zřetelná čárka. Je vidět i na G-060b.
+I-063,N03-014,"340,2275,975,2504",Nad mezerou mezi slovy „Členy“ a „výboru“ je křížek.
+I-064,N03-015,"1679,2072,2120,2212","Nad prostředkem jména autora je jediný lomený znak. Není zřetelné, zda má platnost přehlásky."
+I-065,N03-016,"624,1222,1211,1421","Jméno obchodníka je zde napsáno „Cyril Dostal“, na I-063 „Cyril Dostál“ a na I-061 „Cyrill Dostál“."
+I-073,N03-024,"252,2520,895,2715",Nad koncovým y ve slově „schopný“ je krátká tečka.
+I-073,N03-024,"1422,2784,2444,2967",Za názvem slavnosti je jen jedna horní uvozovka.
+I-074,N04-001,"767,472,1379,627",Nad slovem „(okrskového)“ je připsáno „veřejného“. Přepis zachovává obě slova.
+I-074,N04-001,"1790,3136,2231,3255",Nad i v příjmení Klimkem je krátký zahnutý tah směřující doprava dolů. Shoduje se s tečkou nad samostatným i na dalším řádku. Čárky ve slově „náčelníkem“ míří doprava nahoru.
+I-074,N04-001,"1234,2709,1734,2842",Ve spojení „o naší jednotu“ má zájmeno na konci dlouhé í.
+I-078,N04-005,"136,3001,570,3185",Ve slově „dešt“ je háček nad š. Vedle koncového t dobíhá klička z „Veřejné“ o řádek výš. Samostatný háček u t není vidět ani na G-076b.
+I-079,N04-006,"717,2722,1102,2967",Slovo „tisíců“ je připsáno nad řádkem mezi „potlesk“ a „nadšených“.
+I-080,N04-007,"897,1743,1090,1890",Křížek za slovem „prodloužen“ je přímo v rukopisu.
+I-081,N04-008,"1663,2968,2269,3161","Dlouhý náběh písmene t ve zkratce „a t. d.“ je stejný jako na I-006, I-017 a II-006."
+I-082,N04-009,"1200,1925,1555,2072",Poslední číslice v datu ukončení nájmu je přepsaná. Také na G-080b se oba tahy překrývají.
+I-082,N04-009,"1145,2658,2285,2782",Za slovy „Platil nájmu“ není na tomto listu uvedena částka.
+I-083,N04-010,"614,409,900,520",V prvním řádku je zřetelně čárka. Zápis zní „Taneční vínek“.
+I-083,N04-010,"250,617,787,756",Na místě tečky nad i ve slově „narozenin“ je malý křížek.
+I-083,N04-010,"29,1442,392,1697",Poznámka po levém okraji vztahuje částku za taneční hodiny k roku 1919. Stejnou částku uvádí i zápis na I-075.
+I-085,N04-012,"1154,765,1981,921",Mezi zkratkou „br.“ a příjmením Martiník zůstalo volné místo.
+I-085,N04-012,"277,817,771,943",V zápisu „vřesíňské“ jsou znaménka posunutá doprava. Při stejném sklonu jako u čárky nad í a háčku nad ř vychází druhý háček nad n. Je vidět i na G-083a.
+I-086,N04-013,"736,546,1242,696",Za „Sla“ je vidět nízký tah podobný v. V soupisu na I-094 má Rudolf Sladký zřetelné d.
+I-086,N04-013,"246,2907,825,3037","Třetí písmeno ve jménu „Sokolová“ má stejný krátký dřík a pravé rameno jako první k ve slově „všesokolský“ na tomto listu (1492,1420,1871,1580). U z ve jménu Kozub je horní tah kratší."
+I-093,N04-020,"458,970,1205,1103",Počáteční d ve slově „dovolená“ má stejnou smyčku jako ve spojení „Život a dílo“ na I-092. Velké D ve slově „Dějiny“ na témže listu má zvláštní náběh odspodu.
+I-095,N04-022,"1350,2082,2076,2282",Ve výčtu cvičenců je „Franda Jirák“. Na I-096 se u výsledků píše „Frant. Jirák“.
+I-096,N04-023,"279,2896,1011,3025",Ve jménu „Krsička“ má s špičatý vrchol a uzavřenou spodní kličku jako ve slově „presidenta“ výše. Písmeno t v „Historie“ o dva řádky níž je přeškrtnuté.
+I-096,N04-023,"1034,449,1579,588",Před číslem 90 je velké Z s příčkou jako ve jménu Zdražila o dva řádky níž. Malé z v „Každý z nich“ má jiný tvar.
+I-097,N04-024,"1080,849,1511,1063",V názvu „Potaš a Perlmutter“ je mezi e a vysokým l ještě jeden nízký tah. Vynikne při srovnání se spojením el ve slově „Veselohra“ na témže řádku.
+I-098,N05-001,"1807,1818,2188,1976",Na fotografiích II-007b a II-007c se příjmení faráře Gec opakuje zřetelně.
+I-098,N05-001,"1877,970,2365,1110",V titulu „Na Kresách.“ mají velké K a N dvě šikmá ramena. Stejné K je vidět i na začátku příjmení Kostřica o řádek níž.
+I-099,N05-002,"251,2584,852,2739",U „Revisory účtu“ není nad posledním u kroužek ani na G-097a. Zápis z roku 1920 na I-077 má „Revisory účtů“.
+I-100,N05-003,"1680,1062,1947,1235",V údaji o počtu dorostenců v Porubě je druhá číslice přepsaná. I na snímku G-098a zůstává vedle obloučku spodní tah.
+I-100,N05-003,"1033,718,1739,907","Za názvem časopisu „Vzkříšení“ stojí tečka těsně vlevo od horních uvozovek, stejně jako u názvu „Otec“ na I-087."
+I-101,N05-004,"244,3061,727,3252",Slovo „Ach“ je dopsáno nad začátek názvu hry a první písmeno slova „ta“ je přepsáno.
+I-101,N05-004,"145,3457,769,3686","Ve slově „Baťoch“ je háček posunutý nad o, podobně jako u ď ve slově „Rozřaďovacích“ na listu I-091 (N04-018, 1852,512,2602,726)."
+I-101,N05-004,"351,2514,1207,2746",Po názvu „Mrak“ má počáteční d slova „drama“ stejnou smyčku jako d ve slovech „dílo“ na listu I-092 a „dovolená“ na listu I-093.
+I-102,N05-005,"259,1382,2011,2213",Nahoře zbyly jen spodní části několika písmen z předchozí zprávy. Dole je vidět horní část prvního řádku další zprávy. Totéž zachycuje snímek G-100a.
+I-102,N05-005,"534,1382,1061,1421",Čtení prvního útržku je jen návrh. V prostředním slově zůstala skupina spodních tahů a konec podobný „ský“ ve slově „sokolských“. Poslední slovo má stejné spodní oblouky jako „odbor“ u zprávy o divadle. Horní části písmen ani diakritika se nezachovaly.
+I-102,N05-005,"1570,2161,1827,2224",Na konci dolního útržku je zřetelné „Sviad-“ s tečkou nad i a horní částí a. Zbytek slova je mimo výstřižek.
+I-103,N05-006,"767,1980,2157,2332",Zápis „Rudolf Slavký“ se tu opakuje dvakrát. Čtvrté písmeno má týž tvar jako v ve jméně Slávka na tomto listu a v posledním výskytu příjmení na I-106.
+I-104,N05-007,"1429,1215,2172,1386",Ve jméně „Mařenky“ je háček nad ř posunutý nad e stejně jako ve slovech „prostřední“ a „přehledu“ v úvodu tohoto listu. Na I-126 je v zápisu „s Mařenkou Pivoňovou“ háček přímo nad r.
+I-105,N05-008,"963,252,1815,528",Před slovem „poštmistra“ je pouze zkratka „v.“. Ve spojení „v r. 1901“ o řádek níž jsou v a r oddělené.
+I-106,N05-009,"869,3245,1473,3389",U člena výboru a u režiséra stojí „Ruda Sladký“. V řádku pro hospodáře je „Ruda Slavký“.
+I-106,N05-009,"1039,1486,1651,1639","V seznamu výboru je u jména Ruda zřetelné d v příjmení Sladký. Stejné d je v řádku pro režiséry (1879,2496,2413,2653)."
+I-107,N05-010,"168,444,1262,622",V prvním nadpisu je druhé n ve slově „Činnost“ dopsané nad řádkem.
+I-110,N05-013,"1661,2520,1988,2687",Ve druhém zápisu příjmení je po l nízká klička. Totéž ukazuje G-108b. Klička se podobá v ve slově „výborové“ níže. Možné je i smyčkové d. V seznamu náhradníků na stejném listu je ve jménu Valder d s vysokým rovným dříkem.
+I-113,N05-016,"972,716,1465,837","Čtení „Krylova“ u titulu „Ta třetí“ potvrzuje i zápis I-059 (N03-010, 1157,952,2055,1109)."
+I-113,N05-016,"1315,1380,1842,1546",Ve zkratce „českosl.“ je háček posunutý nad e stejně jako ve slově „českých“ pod nadpisem Úmrtí na tomto listu.
+I-113,N05-016,"275,2837,1692,3092",Ve zkratkách „JUDr“ a „Dr“ písař podtrhl r dvěma čárkami a za r nedal tečku. Stejné podtržení je na I-024. V sazbě je podtržení jednoduché.
+I-114,N05-017,"1170,548,1464,692","V tištěném nadpisu je místo „Polanky“ rukou vepsáno „Poruby“. Obě podoby zůstávají v přepisu, původní je přeškrtnutá."
+I-115,N05-018,"964,1481,1514,1640",Přes příjmení člena výboru vede světlý pruh. Nad ním je zachovaná horní smyčka a pod ní návrat k počátečnímu V jako u Vladimíra Blažeje a níže u revisora Adolfa Valdera. Velké F ve jméně Figalla nad nimi má odlišné horní rameno a příčku.
+I-116,N05-019,"1486,1877,2278,2133",Ve spojení „dorostenců a žáku III. okrsku“ je kroužek jen u prvního slova. Stejné čtení nabízí i G-114b.
+I-118,N05-021,"1417,3458,1686,3556",Výstřižek má v sousloví „bludný blavan“ přehozená písmena. Stejná sazba je na snímku G-116b.
+I-118,N05-021,"1483,3691,1757,3844","U ď ve slově „Přijďte“ je vpravo nahoře krátký tah zahnutý dolů. U prostého d ve slovech „odpočíval“, „podívat“ i „odhalení“ vybíhá horní patka jen doleva. V následujícím řádku je konec slova „den“ dopsán rukou."
+I-119,N05-022,"882,1800,1290,1984",Ve slově před výrazem „nábytku“ chybí část tahu. Na snímku G-117a je stejné místo vybledlé.
+I-119,N05-022,"1531,2098,1767,2265",Zkratka „t. r.“ je připsána nad řádkem mezi slovy „srpna“ a „do“.
+I-122,N06-001,"180,2059,1423,2508","Rudolf Buroň je zapsán dvakrát. Poprvé stojí u funkce hospodáře, podruhé u svorky, která spojuje hospodáře s novinářem."
+I-122,N06-001,"214,2989,851,3217",Ve spojení „Do smirčího soudu“ je nad prvním i tečka. V zápisu na I-115 je na stejném místě čárka.
+I-123,N06-002,"237,1980,2382,2257","Rukopis uvádí hrubý příjem 5602 Kč, vydání 3393 Kč a čistý zisk 1669 Kč. Částky spolu početně nesouhlasí. V přepisu zůstávají všechny tři údaje podle rukopisu."
+I-124,N06-003,"430,761,1046,954",V řádku k 24. dubnu se píše „oborný učitel“.
+I-125,N06-004,"215,1203,460,1603",U hry Ta naše Máňa čtu 1./12. Začátek jedničky je prohnutý. Stejnou číslici lze porovnat s označením měsíce v témže řádku.
+I-125,N06-004,"2006,3327,2537,3456",Mezi š a n v příjmení Mikšaník je tmavé očko s navazujícím tahem u základní linky. Stejný tvar má krátké a ve jménu Navrátil o řádek níž.
+I-129,N06-008,"345,2176,782,2566","Číslice 5 před slovem „dorostenců“ má téměř uzavřenou spodní smyčku a vodorovný horní tah jako v datu „5. října“ na I-131 (N06-010, 275,1851,695,2075). Tři šestky v sousedních řádcích začínají dlouhým šikmým tahem a uvnitř mají volný konec smyčky."
+I-129,N06-008,"1753,3334,2000,3456",Ve výčtu účastníků průvodu je „18 žákyní“. Na obou snímcích je za n vidět ještě í s čárkou.
+I-130,N06-009,"1279,1721,1461,1842",Za číslicí 1 ve spojení „1 dorostenec“ je kratičký vodorovný tah. Navazuje na začátek d. Nečtu jej jako tečku.
+I-132,N06-011,"105,1888,2108,2146","V položce a) je příjmení starosty ČOS Josefa Scheinera, srovnatelné s levým podpisem na II-011."
+I-133,N06-012,"774,3657,1178,3822",V tištěném příjmení Dědch je nad řádkem rukou doplněno o. Přepis vložené písmeno začleňuje do slova Dědoch.
+I-133,N06-012,"805,3860,2159,4090",Za příspěvkem o Porubě zůstaly ve výstřižku tři řádky zprávy ze Staré Vsi. Oba snímky končí slovy „a byl brzy“ a číslem strany 196.
+I-136,N06-015,"1650,2478,1895,2610",V seznamu členů smírčího soudu je za jménem Eda tečka a čárka. Obě znaménka jsou patrná i na snímku G-134b.
+I-136,N06-015,"1330,2774,1948,2893",Za rokem 1931 před částkami příspěvků jsou dvě tečky nad sebou. Horní je na obou snímcích slabší.
+I-137,N06-016,"1723,674,1983,771","Za jménem obce Čejče je světlý přípis. Rok 1931 lze přečíst, označení dne a měsíce je slabé i po zvětšení."
+I-137,N06-016,"392,1148,2339,2012",Za údajem „14. června“ není před „V průvodu“ vidět tečka. Uvozovky u „práce“ se v dalším popisu skupiny neuzavírají.
+I-137,N06-016,"1848,1645,2430,1781",Při popisu skupiny stojí „17 mužů 4 dorostenců“. Nad posledním písmenem je na N06-016 i G-135b zřetelný kroužek.
+I-137,N06-016,"647,1950,2337,2192","U příjmu je zkratka „kč“, u vydání na dalším řádku „Kč“. Stejný rozdíl je i na G-135b."
+I-140,N06-019,"241,2930,2395,3488",Zápis k roku 1931 uzavírá Otakar Schindler datem 19. února 1934. Následuje rok 1932.
+I-140,N06-019,"1231,220,1927,405",V úvodní větě čtu „zmiňují se“. Nad posledním í je vedle tečky nad j také dlouhá čárka. Je vidět i na G-138a.
+I-141,N06-020,"1086,908,1611,1107",Za počátečním B následuje přímo ž. Tvar „Bžena“ je vidět i na G-139a. Na I-148 je zapsáno „Božena Grünbaumová“.
+I-141,N06-020,"871,708,1117,850",Mezi slovem „starostou“ a dvojtečkou je drobný křížek pod řádkem. Je patrný i na G-139a.
+I-141,N06-020,"1514,1330,2196,1491","U Josefa Konečného je „oficial st. drah“. Nad oběma i jsou tečky, nad a není vidět čárka."
+I-141,N06-020,"1070,1543,1578,1704",U jednatele je za jménem Mika tečka před středníkem a v zápisu „1./II.“ také tečka za jedničkou. U dalších dvou obdobných údajů je pouze „1/II.“.
+I-142,N06-021,"43,739,2096,1627",Poslední číslice v řádku mužů je škrtnutá. Otazník vpravo je součástí zápisu. Tři řádky v dolní části tabulky jsou nevyplněné.
+I-142,N06-021,"31,1820,2340,3320","Po slovech „vítězem zůstává br.“ a „prošli jen 2 a to“ jména v předloze chybějí. U cvičení ve Vřesině zůstala prázdná místa před slovy „žen, dorostenek, žákyň“."
+I-142,N06-021,"945,421,1408,610","V údaji o příspěvku je „pro cvičicího“. Po č následuje i s tečkou, čárka je až nad posledním í."
+I-142,N06-021,"1614,728,1934,899","Nápis nad posledním sloupcem tabulky má uprostřed háček a před dvojtečkou tečku. U prvního písmene se tahy překrývají, konec je nezřetelný i na G-140a. Zkratku nerozvádím."
+I-142,N06-021,"1236,1968,1668,2124",U data závodů jsou za desítkou vedle sebe tečka a čárka.
+I-142,N06-021,"1610,2450,2085,2620",Ve slově „rozřadovací“ není vidět háček u d ani na G-140a.
+I-142,N06-021,"954,747,1333,895","V nadpisu „průměr nášt.“ navazuje na á přímo smyčka š, stejně jako v „naší“ dole na listu. Mezi oběma písmeny není samostatné v."
+I-143,N06-022,"1452,1513,2238,1764",Písmeno n ve jménech Brandstätter a Brandštätter se podobá u stejně jako ve zkratce „Frant.“ na témže řádku. Srov. popisky na I-155 a I-156 a zápis „bř. Brandstättři“ jinou rukou na I-162.
+I-143,N06-022,"354,2431,1035,2675",V příjmení za jménem Jindra je nad s krátký háček. V popiscích na I-155 a I-156 je zapsáno „Jindra Brandstätter“.
+I-144,N06-023,"1380,1263,2090,1458",U názvu hostující jednoty je v prostředku slova „Sokol“ nízké k. Stejnou podobu má k ve slově „Sokol“ u počtu výtisků na I-145.
+I-145,N06-024,"317,405,1350,563",Přípis „o 6. hod.“ stojí nad řádkem. Značka pro vložení je před slovem „se“. Před „pomníku“ jsou nad dolními uvozovkami ještě dvě silnější čárky. Předložka tu není zřetelná.
+I-145,N06-024,"1135,2675,1631,2875",Tvar slova „Sokol“ v druhém řádku odebíraných časopisů umožňuje porovnat drobné k na I-144.
+I-145,N06-024,"1243,2397,2198,2636",V závěru zprávy o průvodu stojí „zpěv pochodový“.
+I-146,N07-001,"1801,1462,2094,1599",Nad slovem „prapor“ je křížek. V přepisu je za slovem.
+I-146,N07-001,"1031,3110,1543,3299",Sloveso „sadil“ má zkrácené d jako ve slově „schodek“ nad tímto odstavcem. Nad i je zřetelná tečka.
+I-147,N07-002,"1448,3002,1975,3258",Slovo „zvláště“ je vepsáno nad řádkem.
+I-147,N07-002,"572,3291,2151,3488",Zápis k roku 1932 podepsal Antonín Figalla 15. března 1934.
+I-147,N07-002,"1601,806,2186,1045",V obratu „nemohla býti vzan zřetel“ není za a písmeno t ani nad ním čárka. Stejná podoba je na G-145a.
+I-149,N07-004,"277,3147,2239,3535",Na konci stránky stojí „v roce 1930 – 11.“. Rok je ponechán podle zápisu v oddílu pro rok 1933.
+I-149,N07-004,"386,2869,2250,3519",Červená svislá čára u levého okraje vyznačuje poslední dva odstavce. V posledním stojí „konal řádně schůze“.
+I-150,N07-005,"81,473,1095,694",Za číslem 17 je v údaji „35 žáků a 17. mužů“ tečka. Je vidět i na G-148a.
+I-151,N07-006,"1090,1829,1611,2033",Nad koncem slova „sokolstva“ je drobná značka v podobě ≠.
+I-151,N07-006,"1092,2172,1684,2350",Slova „a sestrami“ jsou připsána nad řádkem za „bratry“. Vpravo vedle svorky je čárka z horního řádku za slovem „pravda“.
+I-152,N07-007,"152,2503,2249,3578",V podtrženém výčtu stojí „stolní tennis“. Dole na téže straně je „stolní tenis“.
+I-153,N07-008,"1760,3145,2135,3305",Ve zmínce o praporu je v letopočtu přepsaná číslice. Její čtení zůstává nejisté.
+I-153,N07-008,"1085,0,1802,256",V první větě má „vhodně“ nad posledním písmenem háček.
+I-154,N07-009,"570,3129,1482,3358",Poslední položka soupisu zní „2 rezave rapíry“. Nad posledním e přídavného jména není čárka.
+I-155,N07-010,"124,503,1651,1243",Podtržený nápis „Hřiště pro házenou.“ stojí vlevo vedle obrázku č. 2.
+I-156,N07-011,"541,684,2180,2724",Podtržené názvy jsou vpravo vedle fotografií. Čísla obrázků jsou nad nimi.
+I-156,N07-011,"157,502,1038,690",V příjmení „Havlásek“ je pravý tah písmene a oddělený od oválu. Srov. spojení av ve slově „pravo“ pod obrázkem č. 3.
+I-156,N07-011,"183,2690,356,2825",U popisku kluziště je těsně za číslicí 4 slabá tečka.
+I-158,N07-013,"345,1920,1665,3045",Na N07-013 je pod podpisem stvrzenka č. 448. Samostatný snímek G-164a zachycuje tentýž doklad. Způsob připevnění není ze snímků zřejmý. Poslední číslice letopočtu má otevřenou horní smyčku těsně u podpisu.
+I-158,N07-013,"1254,1920,1633,2305","Na obvodu razítka je velkými písmeny „SOKOL“. Otisk uvnitř je jen částečný, stejně jako na I-164. Na konci prvního řádku stvrzenky lze před otiskem rozeznat a se dvěma dalšími drobnými tahy. Druhý připomíná o i c. Zbytek slova se s otiskem překrývá. Čtení „archiv“ je nejisté."
+I-158,G-156a,"0,713,751,1022",Pod podpisem Miloslava Dvořáčka je zde prázdná plocha. Na záběru N07-013 leží na stejném místě stvrzenka.
+I-158,N07-013,"1107,2346,1352,2442",Za slovem „korun“ je krátká skupina písmen s háčkem a samostatnou vysokou smyčkou. Slabá tečka pod jejím pravým okrajem je vidět i na G-164a.
+I-159,N07-014,"401,2298,2390,2683",Za tento list je zařazen samostatně dochovaný strojopis G-158a. Poznámka „Celý zápis tento jest vlepen do kroniky“ a sled snímků G-157 až G-159 dokládají jeho souvislost s textem.
+I-159,N07-014,"1028,2570,1830,2711",Za slovem „skutečně“ je v obou záběrech včetně G-157a tečka. Následuje malé d ve slově „důstojný“.
+I-159,N07-014,"359,1227,1350,1430","Slovo „lednové“ je celé přeškrtnuté, za ním stojí „březnové“."
+I-159a,G-158a,"148,938,357,987",Za slovem „nejvíc“ je osmička. Čárka za „cvičení“ v předchozím řádku se dotýká její horní části.
+I-159a,G-158a,"299,968,479,1025","Za „Poté“ je šest přeražených znaků. Podle stop p, d a dvou čárek nad samohláskami a podle téhož slova o několik řádků výš čtu s výhradou „podává“."
+I-159a,G-158a,"640,1813,1138,1905",Ve větě o znovuzvolení presidenta jsou na konci slova „což“ dva přeražené znaky. Přepis zachycuje čitelný výsledek opravy.
+I-160,N07-015,"794,607,2563,1477",Datum volby stojí jako „14. ledna“. V řádku pro vzdělavatele je nad přeškrtnutým jménem „Zdeněk“ uvedeno „Miloš“.
+I-161,N07-016,"469,2423,1686,2710",Ve slově „vzdělávací“ jsou dvě písmena přepsána a nad nimi je malý křížek. Znak za číslem 100 tvoří dvě nuly s vodorovnou čarou mezi nimi. V textu jej vyjadřuje %.
+I-162,N07-017,"1136,3273,1726,3405",Ve větě o vybírání poplatků stojí „bř. Brandstättři“. Příjmení obou bratrů je v jednotném čísle také u obrázku 3 na listu I-156.
+I-163,N07-018,"750,1674,1370,1854",Slovo „družstvo“ stojí nad „(jednota)“. Obě čtení jsou v sazbě vedle sebe.
+I-163,N07-018,"954,1725,2164,1857",Před částkou 25.000 Kč je za slovesem „půjčuje“ tečka. Je vidět i na G-162a.
+I-163,N07-018,"294,2811,2294,3756",Snímek G-162b končí pod podpisem O. Schindlera. Na celém listu je pod ním ještě výstřižek o turnaji házené bez uvedení roku.
+I-164,N07-019,"320,1315,1778,1707","Tužková šipka míří od Projevů hostů před Předání plaket. Přepis řadí řádky podle strojopisu. Na reprodukci je vidět šipka, přebytečné n i vykřičníky ve zkratkách."
+I-164,N07-019,"616,2080,953,2450",Na horním obvodu razítka i na druhém otisku na I-158 je velkými písmeny „SOKOL“. Uprostřed je zčásti patrný znak.
+II-002,M-002,"1630,2058,2728,2269",V rukopisném citátu je „nedbalé“. Na I-003 se vyskytuje „neblahé“. Obě místa jsou přepsána podle svého originálu.
+II-002,M-002,"1851,3290,1932,3349",Mezi „nebyla“ a „po“ je několik hustě přeškrtaných tahů. Začátek ani počet písmen nelze spolehlivě určit.
+II-003,M-003,"1495,648,2381,911","Podpis pod rukopisným úvodem je stylizovaný. Čtení jména podporuje věta o jmenovci na II-001, tahy příjmení nejsou zřetelné."
+II-004,M-004,"51,298,2184,3215",Stejný skupinový snímek je i na I-109. Zde se dochoval na jiném listu s novým nadpisem a vysvětlujícím popiskem.
+II-004,M-004,"1295,1570,1550,2140","Sokolský znak dělí letopočet na dvě poloviny. Číslice nalevo od znaku jsou zřetelnější na druhém otisku fotografie na I-109 (N05-012, 946,3525,1160,3626)."
+II-005,M-005,"1782,155,2130,3182",Na přilepené fotografii jsou oba řádky popisku po stranách oříznuté. Vpravo se nedochoval celý počet osob. Přepis nemění rok 1946 ani údaj o 50letém jubileu.
+II-005,M-005,"1458,1556,1704,1968",Na světlé ploše před skupinou a na úzkém proužku pod ní nelze odlišit případná písmena. Detail zůstává na snímku.
+II-006,G-vyber_rodinna_kronika-v_porube_jsem_prebral,"1392,1473,1797,1601",U Jana Dědka stojí „rodák z Prštného u Zlína“. Srov. I-006.
+II-006,G-vyber_rodinna_kronika-v_porube_jsem_prebral,"1469,1845,1813,2015",Za „měla“ stoupá tah s dvojím přeškrtnutím. V přepisu jej označuje ‡. Vysvětlení na snímku není.
+II-006a,G-vyber_rodinna_kronika-spolku,"0,0,1785,2738","Samostatná fotografie pokračuje ve větě z II-006. Je rozostřená, zejména vpravo u hřbetu. Fotografii ani II-006b nelze doložit jako vevázaný list druhého dílu."
+II-006a,G-vyber_rodinna_kronika-spolku,"49,102,1785,313",Datum se láme na konci druhého řádku u hřbetu. Na začátku třetího řádku je zřetelné „vence 1894“. Na I-007 je přímo u ustavující valné hromady jiné datum.
+II-006a,G-vyber_rodinna_kronika-spolku,"235,735,1352,953",Ve větě „Odtamtud docházel ještě asi rok do Poruby“ má k velmi nízkou smyčku. Stejnou podobu má skupina „rok“ o řádek výš ve spojení „téhož roku“.
+II-006b,G-vyber_rodinna_kronika-v_sokolu,"0,0,2814,190",První řádek začíná uprostřed výpovědi. Přímé napojení na poslední řádek snímku II-006a není jisté. Závěrečné „jednak proto“ má pokračování „jednak také proto“ na II-007.
+II-006b,G-vyber_rodinna_kronika-v_sokolu,"298,1211,1598,1531",Ve slově „ctižádostivá“ se opakuje skupina písmen z „žádostí“ na řádku výše. Podobně jsou psána obě t ve slově „ctižádostivý“ na I-017.
+II-006b,G-vyber_rodinna_kronika-v_sokolu,"0,0,587,109","První slovo čtu „spiritisoval“. Je vidět spodní tah p, tři tečky nad i a zřetelné zakončení „oval“. Počáteční tah s se dotýká okraje snímku."
+II-006b,G-vyber_rodinna_kronika-v_sokolu,"2211,0,2775,155","V závěru prvního řádku je za „nebylo“ tečka a pomlčka. Tmavá stopa nad tečkou je na konci tahu o, podobně jako u slova „proto“ před posledními dvěma řádky."
+II-007,G-vyber_rodinna_kronika-jednak_take_proto,"1422,1274,1737,1393",Ve jménu obce za příjmením stavitele čtu „z Lazců“. Stejný tvar má zápis na I-019.
+II-007,G-vyber_rodinna_kronika-jednak_take_proto,"64,1713,530,1822",Ve větě „Byla postavena poměrně lacino“ končí poslední slovo uzavřeným o. Stejný tvar má i na fotokopii M-007.
+II-007a,G-vyber_rodinna_kronika-ze_svinova,"0,0,711,87",Za slovy „Po důkladném nacvičení jsme“ zasahuje první řádek za horní okraj snímku. Následující tři samostatné fotografie II-007a až II-007c doplňují úryvek na II-007. Jejich pořadí vyplývá z návaznosti vět.
+II-007a,G-vyber_rodinna_kronika-ze_svinova,"8,88,684,229",Věta o návštěvnících koncertu v Příboru má před „starosta“ levou závorku. Do konce věty není uzavřena.
+II-007a,G-vyber_rodinna_kronika-ze_svinova,"215,648,679,713",U slova po „Příspěvky“ splývají tahy uprostřed. Po slově „nestačily“ je čárka.
+II-007b,G-vyber_rodinna_kronika-nasi_cinnost,"1699,303,1920,694",Konce několika slov chybějí na pravém okraji snímku. Příjmení Schmied se níže v témže textu opakuje celé.
+II-007b,G-vyber_rodinna_kronika-nasi_cinnost,"1054,238,1721,442",Zavírací uvozovky jsou nad pomlčkou. Stejně končí přímá řeč na II-007c.
+II-007b,G-vyber_rodinna_kronika-nasi_cinnost,"1414,2218,1918,2366",Ve spojení „ještě více jeho ženy“ je po c patrné malé očko e. Podobně končí „hostince“ ve větě o hostinském Klosovi.
+II-007b,G-vyber_rodinna_kronika-nasi_cinnost,"1522,298,1920,427",Za slovy „Aby dosáh“ pokračuje tah za pravý okraj fotografie. Další písmena na záběru nejsou.
+II-007c,G-vyber_rodinna_kronika-ukazali,"128,14,997,183",První řádek čtu „na nátlak patra Schmieda“. Ve slově „patra“ není čárka nad a ani písmeno e mezi t a r.
+II-008,M-008,"301,2188,1750,3096",Na dolní části listu je přilepen jen začátek básně z I-109. Úryvek končí slovem „zas.“. Zbylé verše patří k původnímu úplnému zápisu v prvním dílu.
+II-008,G-vyber_rodinna_kronika-zvlast,"541,50,712,448","Na samostatné fotografii lze u pravého okraje přečíst také zakončení slov „miláčkem“, „hudebník“, „povolení“ a „čemuž“. Fotokopie na M-008 konce těchto řádků ořezává."
+II-009,M-009,"443,2795,1905,3874","Výstřižek z PRIO obsahuje titulek, úvod, fotografii a část sloupce se začátkem „vodu za doprovodu hudby“. Chybějící část věty nebyla doplněna."
+II-009,M-009,"1041,1185,1364,1376",Nápis pod jevištěm je rozostřený. Pod linkou jsou mezi hlavami diváků patrné jen zlomky dalšího nápisu.
+II-009,M-009,"1731,802,1955,924",Na malované ceduli jsou vlevo od slova „VOLA“ při dolním okraji dvě čárky. Druhá dvojice je za slovem nahoře.
+II-010,M-010,"355,3444,2101,3605",Ve výčtu se za slovy „pokud jsou evidovány“ závorka neuzavírá.
+II-011,M-011,"360,2743,1765,3003",Na obou stranách letáku je znak s nápisem PORUBA. Drobné písmo pod ním je v obou otiscích rozmazané. Spodní monogram je součástí kresby.
+II-011,M-011,"570,3130,1555,3254",Ve spodním pruhu letáku stojí číslice 121/9770800 pohromadě.
+II-011,M-011,"102,874,378,1000","Podpis nad slovem „starosta“ je v prostředku stažený do několika drobných tahů. Na I-132 se dá přečíst „bratr Dr Josef Scheiner, starosta ČOS.“. Podpis napravo se nedá bezpečně rozvést."
+II-011,M-011,"102,148,259,251",Na růžové známce se prostřední písmena nápisu v oblouku slévají s podkladem. Zřetelné jsou rok a cena.
+II-013,M-013,"305,1937,2252,2191",Předloha má „po spojení námi“ a „obě sezony skončili“.
+II-014,M-014,"1442,2734,2437,2922",Věta začíná slovy „Béčko v této v sezoně“. Obě předložky jsou v tisku.
+II-015,M-015,"279,1980,2218,2055",Na listu je „pravomoce s ním spojené skončili“.
+II-016,M-016,"1116,1530,2314,1684",V tisku je „finalový“.
+II-017,M-017,"1409,966,2248,1130",V tisku je „maldí odchovanci“.
+II-017,M-017,"1927,2765,2288,2860",Rukopisný údaj před slovy „od příznivců“ začíná osmičkou. Druhé číslice se dotýká horní klička písmene h ze slova „hokejbalového“ na dalším řádku. Může jít i o nulu. Nejistá je také následující zkratka.
+II-017,M-017,"1300,2735,1471,2809",Mezi dvěma tištěnými vykřičníky a rukopisným slovem „Zásluhu“ je malá tečka v barvě rukopisu.
+II-018,M-018,"1710,2791,2455,3446",V popisku u fotografie je při pravém okraji rok 1976. Na II-019 se v textu o postupu dorostenek do ligy píše o roku 1978.
+II-018,M-018,"374,1814,2171,1909",V tisku je „dokončena.stavba u mělého osvětlení“.
+II-018,M-018,"383,283,920,383",Na začátku třetího řádku je v „létaji“ písmeno j vepsané těsně mezi a a i.
+II-018,M-018,"1343,1304,1595,1405",Ve jménu „Bialek“ je spodní konec písmene i přerušený. Horní tečka je zřetelná.
+II-018,M-018,"1857,1371,2122,1447",V seznamu prvních hráčů stojí za jménem „Škandera Rudolf“ skutečně „Klajča Juo“.
+II-019,M-019,"1612,2769,2364,3295",Tvar příjmení Aleny Humlové je zde přepsaný přes původní tahy. Stejné jméno lze číst na II-037 a II-051. Ve jméně Junča má třetí písmeno stejný oblouk a koncový tah jako n ve slovech Ustrnul a Alena. Na II-042 je tvar jiný.
+II-019,M-019,"13,965,452,1042",V tisku „Prohrály se Slávii Praha“ mají obě i na konci jména klubu tečku.
+II-020,M-020,"1372,1901,2265,2921",Výstřižek začíná uprostřed věty slovem „brankářky“. Tisk částečně přepsaný rukou je zachycen podle konečného znění.
+II-020,M-020,"2010,3301,2298,3410",Nad i ve jménu „Křičková“ je krátká tečka jako u jmen „Šimková“ a „Kristina“. Čárka nad á na konci příjmení je delší a šikmější.
+II-020,M-020,"126,2584,896,2816",V pozadí dolního snímku je nápis „Optický internet“. Na listině při dolním okraji je vidět „DIPLOM“.
+II-021,M-021,"159,0,1846,734","Doprovodný text uvádí 14. září 2023, plakát na stejném listu středu 13.9.2023. Na neoříznuté fotografii G-sokolsky_den-sokolsky_den_2 je navíc časový údaj 2023/9/13 16:53. Ten je připojen zvlášť pod popiskem levé fotografie."
+II-021,K1-001,"10,591,632,1974",Na tomto snímku téhož listu jsou čitelné i začátky vět v levém sloupci. Výstřižek končí slovem „Sokolovnu“. Plakát vpravo je oříznut po obou stranách již v předloze.
+II-021,G-sokolsky_den-sokolsky_den_2,"791,2128,1324,2324",Na tričku uprostřed fotografie je nápis „SAZKA OLYMPIJSKÝ VÍCEBOJ“.
+II-021,G-sokolsky_den-sokolsky_den_2,"1146,2180,1324,2262",Nápis napravo na stejném tričku je na samostatném snímku i v detailu na M-021 rozmazaný.
+II-022,M-022,"1091,1789,1183,1827",Pod nápisem PORUBA je drobné písmo. Oproti dvěma znakům na II-011 zde nelze rozlišit jednotlivá písmena.
+II-022,M-022,"559,362,949,683",Na dresu brankáře je číslo 13 a pod znakem nápis s nezřetelným středem. Na plakátu dole je nápis PORUBA čitelný celý.
+II-023,C-019,"1001,2873,2211,3227",Tento snímek dovoluje číst vybledlý text na plakátu vpravo dole. Nápisy vlevo na šikmém pásu i na plakátu jsou oříznuté už na nalepených výstřižcích.
+II-023,C-019,"65,3181,929,3616","Na šikmém pásu má druhá číslice v čase začátku nahoře uzavřené očko. Připomíná 8, méně zřetelně 6. Číslice ve druhém řádku má horní oblouk vpravo otevřený a spodní zavřený. Může to být 6 nebo 5. Rastr tisku nedovoluje rozhodnout ani po natočení výřezu."
+II-023,C-019,"1430,1218,2241,1455",Na zádech každé ze čtyř dívek je vidět stylizovaný nápis „Daisy“.
+II-023,C-019,"1053,2368,2493,3322",Na celém skenu M-023 v dolní části mizí postava a téměř celý nápis s adresou. Výřez z fotografie téhož listu C-019 zachovává čitelnou část.
+II-023,C-019,"1430,1218,2241,1455",Pod každým nápisem Daisy je menší řádek. Na dvou tričkách vlevo je v něm patrný začátek „OS“ a koncovka podobná „AVA“.
+II-024,M-024,"1083,405,1805,501",Předloha píše „v odboru všestranosti“ s jediným n.
+II-024,M-024,"300,1751,1846,2144",Jméno „Mirek“ je dopsáno rukou. V závěrečném výčtu se závorka otevřená před „dle“ neuzavírá.
+II-025,M-025,"1399,1171,2435,2253",V rukopisu stojí „ČSFR“. U mistrovských titulů jsou roky v zápisu opraveny na 2002 a 2003. Číslo 2023 je pod dnem 3.2.
+II-026,C-006,"0,3245,2434,3536","Na listu kryje část letáku fotografie. Přepis letáku vychází ze samostatného barevného snímku. Dolní okraj je i tam oříznutý, poslední telefonní číslo je bez jména."
+II-026,M-026,"1908,1901,2294,1999","Příjmení Antonína vpravo pod skupinovou fotografií zůstává nejisté. Ani na K1-004 a C-022 nelze určit, zda mezi l a š stojí ještě další písmeno."
+II-026,C-006,"106,3417,915,3536","Z řádku pod nadpisem „PŘIHLÁŠKY“ jsou na dolním okraji patrné jen vrcholky písmen. Vpravo jsou tři telefonní čísla, uprostřed dvě čitelná jména."
+II-026,C-006,"0,1177,1589,1437",Na plachtě za kurtem je celý nápis RT TORAX. Vlevo jsou vidět jen konce dvou řádků ORAX a ROUP. Na znaku vpravo je čitelné PORUBA.
+II-027,M-027,"12,0,1517,695",Tvary „Místra“ a „umistil“ mají v předloze tuto podobu. Zpod papíru vpravo vyčnívají části dvou řádků.
+II-027,M-027,"493,407,936,558",Tištěné příjmení za křestním jménem Šimon má podobu „Šedinka“. Na II-036 a na dalších listech je „Šeděnka“.
+II-027,M-027,"1360,692,1459,790","Pod slovem VOLEJBAL ve znaku u příspěvku je drobný řádek, který není čitelný ani na snímcích C-031 a K1-005."
+II-027,M-027,"241,1382,533,1465",Na ceduli v ringu je nápis FOSFA.
+II-027,C-031,"1810,0,2270,224","Za boxery je nahoře B, část hranatého písmene a za hlavou prvního z nich SK. Níže zbývá konec „ACE“."
+II-028,G-dokonceni-6,"1210,3010,2045,3295","V prvním popisku stojí „zlena“ a „Kateřina Grabovská“, ve druhém „zleva“ a „Kateřina Grabovský“."
+II-028,M-028,"1113,2440,1911,2722",Šipky vlevo od štítku a pod ním spojují seznamy hráček s fotografiemi. V přepisu jsou u řádků „Horní fotka“ a „Spodní fotka“.
+II-029,M-029,"691,823,900,1358",Pravá část programu plesu je ustřižená již na nalepeném obrázku. Na záběrech K1-007 a C-016 chybějí tytéž konce řádků.
+II-029,M-029,"5,2147,1995,2359","Vlevo je „Volejbalistky“, vpravo „Vojbalistky při novočním posezení“. Nad fotografií vpravo je příjmení Kovalíková s dlouhým í, na tištěném seznamu s krátkým i."
+II-029,C-033,"1165,2638,2553,2907",Rukou je pod snímkem juniorek napsáno „Kristina Mecnerová“. Nad ním je ve výčtu hráček vytištěno „Kristýna Mecnerová“.
+II-029,C-033,"1375,838,2244,1062",Záběr dobře zachycuje diakritiku v seznamu hráček. Záběr M-029 má úplnější okraje fotografií.
+II-029,M-029,"925,686,1719,878",Šipka u seznamu hráček míří k levé horní fotografii. U snímku vpravo samostatný popisek není.
+II-029,M-029,"904,2104,1975,2230",Nad oběma jmény pod fotografií juniorek jsou šipky. V přepisu stojí vedle jmen.
+II-030,M-030,"202,981,801,1135",První sloupec končí slovy „nelze opomenout činnost“. Druhý začíná slovy „udržováno přírodní kluziště“. Záběry K1-008 a C-017 dokládají stejný zlom. Případné chybějící spojení nelze ze snímků doplnit.
+II-030,M-030,"1994,2402,2215,2598",Červená čísla na novoročence splývají s tmavým pozadím. Na pravém okraji chybí konec letopočtu. V přepisu jsou mezi čísly mezery. Na plakátu téhož sletu na II-032 jsou v datu zřetelná lomítka a číslice 5. Dole na novoročence stojí „PF 2024“.
+II-030,M-030,"270,3280,1469,3384",Výstřižek končí na účaří posledního řádku. Za slovem „SOKOLOVNA“ a za číslem „121/97“ nelze rozlišit tečku od spodní části čárky.
+II-030,M-030,"72,2181,1616,2522","Na pozvánce tvoří každý tah v nadpisu dvě souběžné čáry. Stejně vytištěné vodorovné znaménko přepisuji jako spojovník, stejně jako na zmenšenině II-032."
+II-030,C-040,"278,2722,699,2834",Na průčelí budovy v pozadí plakátu je čitelný začátek nápisu „RESTAU“. Další písmena překrývá titulek. Úryvek je v přepisu za adresou.
+II-031,M-031,"256,1120,1844,2034",Pod výstřižkem je nalepen samostatný podklad pro článek. Věta „V roce 1920 se VII. Všesokolského sletu v Praze se aktivně účastnilo“ má dvě „se“ již v předloze.
+II-031,M-031,"315,2005,1814,2177",Podklad datuje sjednocení tělovýchovy rokem 1949. Ve výstřižku na listu II-030 je rok 1948. Přepis zachovává oba údaje.
+II-031,C-036,"1377,2550,1856,2646",Za „Os“ je mezera mezi tečkou a dříkem ve stejné výšce jako u „i“ po „d“. Na snímcích M-031 a K1-009 je ale místy přerušené i „l“. Nelze proto vyloučit čtení „Osladila“.
+II-031,C-036,"156,0,2397,3890",Na fotografii je čitelnější levý okraj titulku i závěr strojopisu. G-dokonceni-7 je shodný soubor.
+II-031,C-036,"1309,3236,2178,3323",V předloze je „Pod jejich vedení pokračovaly“. Za „vedení“ není „m“.
+II-032,M-032,"29,1875,732,2287",Mezi koncem levého proužku „počáteční překážky a“ a počátkem prostředního „sokolskou jednotu“ zřejmě chybí část věty. Stejné okraje jsou vidět na K1-010 a F-008.
+II-032,M-032,"20,2358,2207,3408",Z plakátu se zachovala část se slovem „spojuje!“. C-018 a C-032 ukazují jen tentýž výřez.
+II-032,K1-010,"1154,843,1541,958",Ve slově „podílí“ jsou čitelné dvě čárky. Slovo „Vice“ na prostředním proužku má krátké i také na záběru F-008.
+II-033,M-033,"116,19,2210,255",Nad nalepeným článkem je rukou připsáno „Z webovské stránky“ a jméno autorky.
+II-033,M-033,"133,1507,2087,2085","Ve výčtu oceněných se jméno Jiří Bárta objevuje dvakrát. Poprvé stojí za jménem „bývalý starosta“, podruhé „kronikář TJ Sokol Poruba“."
+II-033,M-033,"144,1836,1223,1955",V seznamu je „bratr Tomáš Macek“. V podkladu na II-031 je „Tomáš Macko“.
+II-033,M-033,"728,2288,1521,2397",Za „Sousedi.“ následuje „děti“ s malým počátečním písmenem.
+II-034,M-034,"1821,330,2360,880",V rukopisu vpravo je mezi „moravsko“ a „slezskou“ mezera podobná mezeře mezi jménem a příjmením o tři řádky níž. Na strojopisu II-033 je „moravskoslezskou“ vcelku.
+II-035,M-035,"1154,1326,1932,1552","Rukopis vpravo uprostřed na M-035 překrývá na K1-013 i F-006 snímek hokejbalistů. Při dolním okraji přibyl také portrét a nový rukopisný popisek. Základem je K1-013, ze staršího stavu je otištěn pouze překrytý popisek."
+II-035,K1-013,"1179,991,1433,1057",U druhého slova na dolním řádku tabule nelze bezpečně odlišit E od É. Na II-038 je týž záběr hřiště.
+II-035,M-035,"1215,3185,1960,3324",Za jménem PETRA VAVŘÍKOVÁ je čárka a svislý tah. Okraj diplomu je ve všech třech záběrech oříznutý.
+II-035,F-006,"658,1401,1256,1663",Text na okraji stanu je vidět z rubu. Nad koncovým „Ě“ je zřetelný háček. Pokračování za „www“ je mimo snímek. Na střeše zakrývá tyč část nápisu. Před písmeny „ska“ jsou dva bílé tahy oddělené příčkou. Mohou tvořit vykřičník.
+II-035,K1-013,"1177,2242,1306,2282",Slabý nápis na budově v pozadí čestného uznání začíná patrně „RESTA“. Jednotlivá písmena splývají i na záběrech F-006 a M-035.
+II-036,K1-014,"66,2390,1537,2537",Popisek pod fotografií kroniky a hrnků je na K1-014 a zčásti na F-005. Na M-036 je na jeho místě prázdný okraj.
+II-036,M-036,"1816,2360,2161,2476",Nad okny budovy vyobrazené na pravém hrnku stojí RESTAURACE. Červený nápis pod obrázkem je rozostřený a stáčí se do strany.
+II-036,K1-014,"581,1392,1488,1945","Přepis nápisů na hrncích postupuje zleva doprava. Na prvním ani na prostředním nelze rozlišit písmena u dna. Na prostředním je vidět „1894 - 2024“, na pravém snímek končí po „1894 -“."
+II-037,K1-015,"1252,20,1586,174",Označení věkové skupiny je v rukopisu přepsáno přes starší zápis. Oba snímky včetně F-004 zachycují smyčku l a ovál a. Na začátku slova splývají staré a nové tahy.
+II-038,K1-016,"184,900,1653,1077",Širší záběr hokejbalistů zachycuje celou skupinu. Střed obrázku a portrét z dolní koláže jsou zvlášť vlepeny i na II-035.
+II-038,F-003,"749,270,1148,405",Nad písmenem E ve slově ARÉNA je na K1-016 světlá stopa. Na druhém záběru není čárka zřetelná.
+II-038,K1-016,"667,135,843,279",Na ukazateli skóre jsou dvě nuly a o řádek níž jednička. Ve spodním čtyřmístném údaji nelze odlišit případný oddělovač. Poslední číslice má otevřený levý okraj. Drobné nápisy nad čísly splývají.
+II-038,K1-016,"704,1309,1002,1495",Na obou bílých dresech uprostřed koláže je ve znaku nápis PORUBA. Vpravo nahoře zůstala jen dolní část téhož znaku.
+II-038,F-003,"277,1561,402,1691",Vlevo nahoře v koláži je na modrých kalhotách číslo 96. První číslice má uzavřené očko.
+II-038,F-003,"788,2136,1251,2344",Na mantinelu za hráčem je vidět „STRAVA“ a pod ním „ORUBA“. Začátky nápisů zakrývá dres.
+II-039,F-002,"1136,2722,2541,3833",Fotografie F-002 zachycuje doklad ještě před přelepením pravé části výstřižkem. Na K1-017 již přibylo slovo „senior“. Na dokladu je kromě jména i osobní identifikátor.
+II-039,F-002,"2010,3052,2523,3156",U částky vypsané slovy vede po třetím písmenu dlouhý vodorovný tah. Mezi obě skupiny písmen se v přepisu vkládá pomlčka.
+II-039,F-002,"1334,3602,1762,3702",Za slovem TENIS stojí v uvozovkách jediný znak bez vodorovné příčky. Může jít o číslici 1 nebo písmeno A.
+II-040,K1-018,"877,1858,1599,2533",Dole vpravo je výstřižek. Na starším snímku F-001 byla na tomto místě ještě jinak oříznutá kopie skupinové fotografie vpravo nahoře.
+II-040,K1-018,"936,2189,1183,2370",Na fotografii pamětního listu je první písmeno nadpisu téměř neviditelné. Nelze bezpečně přečíst drobný tisk nad jménem a pod ním ani oba podpisy pod znakem.
+II-040,F-001,"41,2286,662,2384",Na řádku s datem začíná příjmení malým v. Nad r je vidět stejný háček jako ve slově „března“. Nad posledním a je slabá čárka. Znaménko nad i nelze rozlišit.
+II-041,K1-019,"464,1665,825,1938",Prostřední sloupec výstřižku začíná částí slova „lení“. U tiráže uprostřed dole chybí pravý okraj. Pokračování titulku prvního článku je nalepeno pod fotografií.
+II-041,K1-019,"1127,393,1153,542",Vlevo od obrázků na tričku je svislý nápis. Po otočení doprava lze rozeznat úsek „POLU V PO“. Začátek zakrývá paže a další písmena splývají.
+II-042,F-012,"960,1910,1263,2029","V příjmení „Jurča“ se třetí písmeno nahoře napojuje na č, podobně jako r na b ve jménu „Hrbek“. Písmeno n ve slově „házené“ má tah až k účaří. Na II-019 je psáno „Junča“."
+II-042,K1-020,"708,2510,969,2576",Pod snímkem uprostřed dole stojí „Kristina Tichá“. Nad posledním i ve jménu Kristina je tečka.
+II-042,F-012,"195,527,354,685",Část nápisu na tričku „I NEED / COFFE… / NOW!“ překrývá vedlejší postava.
+II-042,F-012,"984,1607,1282,1727",Třetí písmeno v příjmení předsedkyně kontrolní komise se nahoře váže k následujícímu e podobně jako r ve slově „zprava“. Připadá v úvahu i čtení „Hovečková“.
+II-042,F-012,"267,1644,501,1746",Za slovy „Kontrolní komise“ jsou nad pomlčkou a pod ní vidět dvě tečky.
+II-042,K1-020,"1139,2507,1332,2572","V popisku uprostřed dole stojí „Jandáčová“, v seznamu na II-037 „Jandačová“."
+II-042,K1-020,"565,1101,945,1250",Příjmení po jménu Monika začíná stejným H jako Hnilička a Hrbek na obou řádcích nad ním. M ve jménech Monika a Miroslav má vpředu oblouček u horního okraje.
+II-043,K1-021,"131,1588,990,2071",Rukou dopsané „červnu 2025“ stojí vpravo vedle řádku končícího slovem „v“. Vpravo dole je rukou připsán také rok vedle zprávy o boxu.
+II-043,F-011,"33,1196,2118,1947","Přehled činnosti začíná výčtem s nohejbalem, později má oddíl nadepsaný „Hokejbal“. Za slovem „ZOO“ končí vystřižený text čárkou."
+II-043,F-011,"1643,2483,2067,2790","Na reklamě, kterou drží boxeři, jsou tři hesla „Kompletní STřecha“, „Kompletní výroba“ a „Kompletní servis“. Další drobný tisk nelze bezpečně přečíst."
+II-043,K1-021,"283,2166,779,2304",Na pozadí skupinové fotografie se opakuje nápis „OSTRAVA!!!“.
+II-043,F-011,"862,1165,1426,1277",Strojopis uvádí příjmení „Richtoris“. V rukopisu na II-038 stojí „Rechtoris“.
+II-043,F-011,"120,2243,388,2357","Horní okraj výstřižku prochází těsně nad písmenem U ve slově „Uspěšné“. Nelze určit, zda nad ním byla čárka. Také vršky obou sousedních háčků jsou seříznuté."
+II-043,F-011,"1591,2231,1778,2417",V pozadí fotografie boxerů je promítaný plakát. Většinu drobného písma nelze rozlišit. Přední reklamní tabule je čitelnější na samostatné fotografii F-011.
+II-044,K1-022,"149,515,503,609","Značky v dolní části plakátu jsou přepsány po jednotlivých tečkách, čárkách a svislicích."
+II-044,K1-022,"149,752,1422,828",V prvním řádku je zřetelně vytištěno „děti u oddílu všestrannosti“.
+II-045,F-010,"0,2530,1825,2884",Na K1-023 chybějí začátky některých řádků pod plakátem. Na fotografii F-010 je levý okraj celý.
+II-045,K1-023,"0,18,1024,215",Po obou stranách názvu je znak s drobným nápisem. Vpravo nápis končí na okraji sousedního výstřižku za písmenem B. Také na fotografii F-010 chybí konec slova.
+II-045,F-010,"1690,3345,1799,3478",Na diplomu uprostřed snímku začátek nápisu zčásti zakrývá ruka. U čísla před slovem „MÍSTO“ není možné odlišit jedničku od velkého I. Drobné řádky mezi nápisy splývají.
+II-045,F-010,"1486,1258,1953,1686",Na jednom z praporů za hráči je čitelný nápis „Futsal“. Na obou dresech jsou tři vykřičníky.
+II-045,F-010,"1285,2955,2445,3252",Za mažoretkami jsou vidět části žlutých písmen. Levý okraj fotografie protíná první z nich. Vpravo jsou zřetelná písmena TES.
+II-046,K1-024,"1023,749,1123,799",Obě tečky za slovem „Foto“ jsou velmi světlé. Na zvětšeném výřezu je lze rozlišit.
+II-047,K2-001,"55,826,338,960","První číslice data je přepsaná, nahoře je vidět 7."
+II-047,K2-001,"698,1004,874,1139",Za slovem „Poruba“ se případná čárka dotýká vysokého tahu písmene k ze slova „spoluhráčky“ v dalším řádku.
+II-048,K2-002,"1171,1943,1617,2172",U zprávy o plese stojí datum 24.2.2026. V horním výstřižku na II-046 je ohlášen na 14. února.
+II-048,K2-002,"392,762,776,832",Na pravém okraji plakátu je za písmenem Z vidět jen spodní část dalšího tahu. Celý název „SAREZA“ je čitelný v rukopisném popisku vedle plakátu.
+II-048,K2-002,"1191,2174,1617,2325",Nad závěrečným e názvu skupiny je čárka. U příjmení za křestním jménem Terezy se tahy kříží s předcházejícím řádkem. Koncovku lze číst také jako „-ové“.
+II-048,K2-002,"1464,2410,1617,2510",Šikmá čárka za slovem „atmosféry“ může být součástí slova „podíleli“ o řádek níž.
+II-048,K2-002,"1448,1992,1617,2065",Za slovem „kterého“ je zřetelné jen e. Případné s s ním splývá.
+II-048,K2-002,"1336,28,1558,204",V nápisu za soutěžícími je z prvního písmene vidět jen pravá část. Začátek druhého řádku zakrývá postava v černém.
+II-048,K2-002,"981,163,1392,565",Na všech třech listech lze přečíst záhlaví. Drobný tisk pod ním i nápis na žlutém sáčku uprostřed jsou rozmazané. Číslice 1 je na tabulce u nohou soutěžící.
+II-049,K2-003,"468,697,979,817",V rukopisu není mezi „sokolporuba“ a „cz“ vidět tečka. Na následujícím řádku v druhé adrese tečka před „cz“ stojí.
+II-049,K2-003,"1155,2116,1369,2180","V datu se konec devítky dotýká dalšího krátkého tahu. Nelze rozhodnout, zda je to tečka."
+II-049,K2-003,"991,1947,1092,2002",Štítek poháru má několik nezřetelných řádků. V přepisu jim odpovídá jediná značka za podpisy na diplomu.
+II-049,K2-003,"1150,1614,1226,1716",Na medaili jsou svisle pod sebou čtyři písmena. Po otočení doleva se poslední podobá písmenu U. Menší řádek splývá s podkladem.
+II-049,K2-003,"1074,1660,1282,1748",Na černém dresu je pod částečně zakrytým nápisem „Sa…on“ menším písmem „Váš stavební partner.“
+II-049,K2-003,"406,1738,513,1802",Na trenýrkách boxera na levém snímku je nápis „OCTAGON“. Menší řádek pod ním nelze přečíst.
+II-049,K2-003,"1331,1916,1496,1964","V patě diplomu jsou čtyři značky. Na druhé zleva lze rozeznat nápis FOSFA, který je i v záhlaví."
+II-049,K2-003,"1314,1716,1411,1753",Číslice pod modrým záhlavím diplomu splývají. Navrženému čtení odpovídají skupiny číslic a datum v rukopisném popisku pod snímkem. Na diplomu nejsou spolehlivě čitelná ani interpunkční znaménka.
+II-049,K2-003,"1335,1816,1469,1893",Na prvním řádku diplomu se uprostřed ztrácejí tahy tužky. Ve druhém lze rozeznat začátek příjmení a křestního jména. Pod snímkem je čitelně napsáno „Matěj Skýpala“.
+II-050,K2-004,"61,161,1143,354",Stejný znak je po obou stranách záhlaví. Jeho opis je přepsán jednou podle zřetelnějšího levého otisku.
+II-050,K2-004,"1560,695,1699,1358",Na pravém okraji listu splývají konce několika řádků v ohybu papíru. Poslední tahy obou slov „žačky“ se navzájem překrývají.
+II-050,K2-004,"1065,810,1513,883",Vedle jména Tichá stojí „Kristýna“. Na II-042 je pod spodní fotografií napsáno „Kristina“.
+II-050,K2-004,"1361,134,1527,311",Na dresu hráčky na černobílém snímku je pod číslem 8 trojice vykřičníků.
+II-050,K2-004,"1545,1018,1699,1089",Za r ve slově po „čtyř“ je v ohybu listu vidět jediný nezřetelný dřík a nad ním čárka. Nelze rozhodnout mezi „kategorí“ a „kategorií“.
+II-050,K2-004,"1556,1284,1699,1364",Po č je u vazby zřetelný již jen krátký tah. Na začátku příštího řádku stojí „výkony“.
+II-051,K2-005,"0,2073,1679,2622",Rukopis sám uvádí jako zdroj web. Přepis vychází pouze ze zápisu na fotografii.
+II-051,K2-005,"865,1992,957,2070",Na řádku s telefonem splývá tečka za TEL se spodním tahem písmene L. Dvojtečka je dál od písmene než na řádku E-MAIL.
+II-051,K2-005,"1228,951,1356,1066",Bílý pruh mezi dvěma horními snímky na plakátu protíná nápis na zádech. Vpravo jsou čitelné konce „ZENÁ“ a „PORUBA“.
+II-052,K2-006,"841,857,1783,1024","V ručně psaném textu nad výstřižky stojí „oddílu nohejbalu“ a „do fazóny MS“, o řádek níž pak „ukázky hokejbalu“."
+II-052,K2-006,"1153,362,1388,449",Malý nápis pod názvem PORUBA je neostrý. Obdobný znak je i na náborovém letáku na listu II-011.
+II-052,K2-006,"928,1265,1575,1687",Na mantinelu v pozadí horního snímku je čitelné „DOPRAVNÍ PODNIK OSTRAVA“. Nápisy v pozadí snímků zůstávají na fotografiích.
+II-052,K2-006,"458,463,618,623",Hráč vpravo na úvodní koláži má na zádech číslo 12. Písmena v bílém nápisu nad ním splývají.
+II-052,K2-006,"1581,214,1783,304",Za částí „reprezent“ se písmo stáčí do ohybu listu. Za posledním obloučkem fotografie končí. Další řádek začíná slovy „naší planety“.
+II-053,K2-007,"736,804,1670,1164",V dovětku kronikář zmiňuje Knihu zápisů výboru TJ. Samostatný soubor snímků této knihy se mezi dodanými prameny nepodařilo rozpoznat.
+II-054,W-001,"0,0,1131,1600","Záznam nepochází ze snímku kroniky, ale z článku SMUTNÁ ZPRÁVA na webu TJ Sokol Poruba (uložená stránka page.html). Text článku je přepsán ze stránky, parte z tohoto obrázku. Na webu je autorka uvedena jako „Petra vavříková“. Záhlaví článku tvoří ořez téhož parte, a proto se samostatně nereprodukuje."
+II-054,W-001,"330,1574,800,1600","Patička parte s údaji pohřební služby se do přepisu oznámení nezahrnuje, takže přepis končí podpisem pozůstalých jako u II-053, jehož parte patičku nemá: Pohřební ústav Charon, O.-Poruba, Francouzská 54, tel. 59692 37 09 www.charon-ova.cz."
+II-P01,G-clensky_prukaz-2,"287,1805,843,1999",Před čitelnější částí levého podpisu je dlouhý vodorovný tah. Počáteční písmena nelze rozlišit.
+II-P02,G-clensky_prukaz-1,"0,0,1248,1691",Levá strana s fotografií a podpisem Lumíra Bárty je čitelnější na II-011 vpravo nahoře. V příloze je jen protější strana téže legitimace.
+II-P02,G-clensky_prukaz-1,"1306,513,1865,728",Druhá část podpisu vůdce není zřetelná. Podpis zpravodaje vpravo tvoří několik spojených smyček.
+II-P02,G-clensky_prukaz-1,"1325,343,2522,564",Za tištěným „jest“ následují dva rukopisné řádky. Mezi slovy „Slezské“ a „Ostravě“ je krátká pomlčka nad podpisem zpravodaje.
+II-P03,G-clensky_prukaz-3,"1620,0,1889,2325",Ze sousední stránky je zachycen pouze úzký svislý proužek s počátkem nadpisu a rubrik. Na fotografii a pod ní jsou tři částečné otisky stejného razítka.
+II-P03,G-clensky_prukaz-3,"93,1928,1521,2275",Čtení podpisů lze opřít i o seznam zvolených činovníků pro rok 1929 na I-122.
+II-P03,G-clensky_prukaz-3,"388,1657,1180,2443",Kruhový nápis je přepsán jednou podle tří částečných otisků a čitelnějších otisků téhož razítka na I-158 a I-164. Na pravém okraji sousední stránky jsou patrné jen svislé tahy číslic.
+II-P03,G-clensky_prukaz-3,"406,1530,1094,1676",V datu po lomítku následuje V a dva šikmé tahy. Nad římskou číslicí je krátká vodorovná čárka. V přepisu stojí „1/VII - 1929“.
+II-P03,G-clensky_prukaz-3,"409,2053,626,2186",U posledního písmene b v podpisu starosty jsou nad sebou dvě skvrnky. Horní se dotýká tahu písmene. Zkratka Fr. je nadepsaná.
+II-P03,G-clensky_prukaz-3,"977,2007,1516,2279",V podpisu jednatele je iniciála J spojená s H. Samostatnou tečku mezi nimi nelze rozlišit. Drobná tečka je vidět nad koncovým tahem písmene k.
+II-P05,G-hazena-1,"0,0,1814,2664","Snímek zachycuje obě strany otevřené knihy. V sazbě je otočen doprava, aby byl nápis na levé straně čitelný."
+II-P06,G-hazena-2,"0,447,159,563",Na levém okraji v pozadí je světlá tabulka. Z této fotografie nelze rozeznat jednotlivá písmena.
+II-P08,G-hazena-5,"329,643,1296,954",Na horním snímku sníh zakrývá část nápisu před tribunou. U obou písmen C ve skupině „VP CO CSTV“ je nad písmenem volná plocha bez háčku.
+II-P08,G-hazena-5,"1235,4009,1798,4043",Na samém spodním okraji vpravo zůstaly vršky bílých znaků. U snímku budovy není čitelný popisek.
+II-P09,G-hazena-6,"1343,3308,1804,3812","Pravý okraj chybí, včetně konce značky autora. V soupisu hráček je Ondřejíčková, v rozpisu branek Ondrejíčková."
+II-P09,G-hazena-6,"820,765,1108,878","Za rokem 1979 a tečkou stojí samostatný svislý tah. Není zřejmé, zda jde o číslici, interpunkci nebo vadu tisku."
+II-P09,G-hazena-6,"0,3277,855,3438",Za celým slovem „šanci“ je na konci řádku spojovník. Další řádek začíná předložkou „na“.
+II-P09,G-hazena-6,"1231,1297,1536,1416",Mezi slovy „Ivo Marek“ je v mezeře slabá skvrna. Za interpunkci ji nepovažuji.
+II-P09,G-hazena-6,"853,1731,1757,2350","U dorostenců je uvedeno skóre 134:67. Součet branek jednotlivých hráčů je 133, počítáme-li Adámkovi i Madleňákovi po 32."
+II-P09,G-hazena-6,"1571,3480,1804,3626",U pravého okraje jsou konce řádků „v jarn“ a „pokud bude“. Poslední tah n přerušuje okraj fotografie. Za e už není vidět žádné písmeno. Výše v článku se spojení „v jarní části“ dochovalo celé.
+II-P10,G-hazena-7,"435,858,617,971","Před slovem „na“ ve zprávě o mladších žákyních je slabá šikmá čárka. Je patrná na snímku, v přepisu ji nepokládám za součást slova."
+II-P11,G-hazena-9,"0,0,2450,1827",Tentýž snímek družstva je nalepen i na II-018. Zde se dochoval na jiném podkladu s vlastním nadpisem a dvěma řádky pod fotografií.
+II-P11,G-hazena-9,"352,0,688,127",V prvním slově „Vítěz“ má čárka nad í podobnou délku jako čárky nad samohláskami ve slovech „krajského“ a „házené“. Tečka nad j v témže řádku je zřetelně kratší.
+II-P11,G-hazena-9,"304,1451,1302,1618",V popisku pod snímkem má i ve slově „účastnik“ krátkou tečku stejně jako j ve slově „nejvyšší“. Čárka nad posledním í v „nejvyšší“ je delší. Poslední k slova „účastnik“ stojí mírně stranou.
+II-P12,G-sokolsky_den-sokolsky_den_1,"1088,622,1464,938",Fotografie nemá vlastní popisek. Na žlutém dresu je znak s nápisem PORUBA.
+II-P12,G-sokolsky_den-sokolsky_den_1,"541,424,616,508",Na modrém tričku je patrný tvar klubového znaku. Drobná písmena ve znaku splývají.
+II-P12,G-sokolsky_den-sokolsky_den_1,"1089,701,1240,856",Za záhybem světlemodrého dresu jsou čitelná písmena „TRAVA“. Začátek nápisu i drobný řádek pod ním jsou nezřetelné.
+II-P13,C-001,"1459,942,1700,1114",Třetí muž zprava drží tiskovinu se snímkem budovy a značkou PRIO. Jednotlivé řádky článku jsou příliš drobné. Samostatný popisek ke skupinovému snímku chybí.
+II-P13,C-001,"1973,868,2173,959",Na tričku druhého muže zprava je nápis „ŠAMPION Z PORUBY“.
+II-P13,C-001,"0,421,235,786",Na horní plachtě zůstal při levém okraji nápis „a.s.“. Na plachtě pod ním je vidět z rubu začátek „INV“.
+II-P13,C-001,"1332,318,2743,619",Část oválné značky překrývá hlava muže. Z posledního písmene na pravém okraji snímku je vidět jen levá část.
+II-P13,C-001,"2364,829,2489,951","V horním oblouku odznaku na bílém tričku je začátek „JAN V“, v dolním dvě číslice. Na záběru II-P14 vesta zakrývá menší část odznaku."
+II-P13,C-001,"271,850,405,945",Nápis na modrém tričku začíná dvojicí písmen. U prvního z nich zasahuje do horního oblouku světlý šev.
+II-P14,C-004,"745,449,858,560",Na bílém tričku je kruhový znak se dvěma raketami. Pravý okraj překrývá vesta. Část téhož znaku je vidět u muže vpravo na II-P13. Ani jeden snímek nemá vlastní popisek.
+II-P14,C-004,"1138,0,2384,929","Oba řádky na plachtě jsou vidět z rubu. Z horního zbývají jen dolní části znaků, z dolního konec „CE“."
+II-P15,C-014,"926,573,1569,859","Na plachtě za muži je znak s nápisy HOCKEY CLUB, HC RT TORAX a PORUBA. Fotografie nemá samostatný popisek."
+II-P15,C-014,"2015,631,2306,885",Vpravo při okraji se znak i nápis opakují. Část písmen zakrývá hlava muže.
+II-P16,F-014,"0,0,3565,2713","Nápisy na diplomech, medaili a kresbě jsou řazeny zleva doprava po řadách nástěnky. Magnety zakrývají části textu. Na polském diplomu je podpis přes razítko."
+II-P16,F-014,"477,2030,855,2113",Horní řádek na spodním levém diplomu překrývá bílý magnet. Nápis „Kategorie minižáci a minižačky“ je celý patrný na stejném formuláři vpravo.
+II-P16,F-014,"2770,1678,3492,1896",Pod fotografií na diplomu POLANKA CUP jsou v šikmém pásu loga partnerů. Některé řádky v nich mají jen několik pixelů na výšku. Vlevo od nápisu Ostravské je kresba postavy před brankou.
+II-P16,F-014,"1212,1188,1379,1247",V pravém záhlaví diplomu ŠPUNTI NA PÍSKU je za znakem nápis „beach HANDBALL“.
+II-P16,F-014,"2913,2442,3132,2657",Drobné písmo na pravé straně obou kulatých znaků na spodních diplomech nelze bezpečně rozlišit.
+II-P16,F-014,"1402,141,1597,353",V horním oblouku znaku B98 je nad I ve slově BOHUMÍN patrná čárka. V dolním oblouku čtu HAZENA BOHUMIN bez čárek.
+II-P16,F-014,"413,108,769,226",Na polském diplomu překrývá magnet horní část posledního písmene ve slově DYPLOM. Ze spodní části písmene jsou vidět dvě svislé nožky.
+II-P16,F-014,"351,884,459,905",V adrese na polském razítku nelze u druhého písmene názvu ulice rozeznat ocásek pod a.
+II-P16,F-014,"614,865,721,968",Vpravo je přes spodní dva řádky razítka svislý tah podpisu. Červený magnet zakrývá konce řádků.
+II-P16,F-014,"988,96,1240,216",Před „SC Bohumín´98“ je vidět tečka. Začátek zakrývá magnet. Číslice 1 je čitelná jen v nápisu na kulatém znaku vpravo.
+II-P16,F-014,"2737,969,2878,1011",Před „025“ vyčnívá zpod magnetu vodorovná patka podobná spodnímu tahu dvojky v témže řádku.
+II-P16,F-014,"985,1394,1230,1448",Mezi „NA“ a „RNAJI“ jsou nad magnetem vidět dva úseky horního okraje písmen. Z prvního vystupuje doleva vodorovné břevno.
+II-P16,F-014,"2281,2549,2372,2612",Pod okrajem žlutého magnetu je vidět jen pravá část číslice. Na levém diplomu z téhož turnaje je v datu zřetelněji vidět 6.
+II-P17,F-015,"1042,2594,2185,2752",Z posledního písmene e-mailové adresy při pravém okraji je vidět jen první oblouček. Další část adresy už na snímku není.
+II-P17,F-015,"0,488,1387,2491",Pod nadpisem a rozpisem tréninků prosvítá velká světlá kresba štíra s částmi písmen. Dole lze rozlišit „OST“. Na dresu hráče je pod znakem vidět „FBK“.
+II-P18,F-016,"0,0,1450,3909",Štítky pohárů jsou přepsány po policích shora dolů a zleva doprava. Přes část textu vede hrana skleněné police. Poslední řadu snímek dole ořezává.
+II-P18,F-016,"0,0,324,800",Na prvním poháru vlevo nahoře není vidět nápis. Nahoře i dole proto první místo v sazbě zůstává prázdné.
+II-P18,F-016,"137,3855,319,3909",Z destičky prvního poháru vlevo dole je na fotografii jen horní hrana. Pod prostředním pohárem jsou vidět dva řádky textu. Další obsah za okrajem záběru nelze určit.
+II-P18,F-016,"445,2245,663,2499",Na dříku poháru s postavou boxera je číslice 1 v medailonu. Nápis na podstavci začíná slovy „1. místo“.
+II-P18,F-016,"809,2754,1020,2855",Nápis na štítku ČESKO-SLOVENSKÝ POHÁR je slovensky. Vlevo od nápisu je stylizovaný znak s hráčem a písmeny.
+II-P18,F-016,"30,3251,190,3317",Část textu na levém štítku ve čtvrté řadě překrývá odraz světla. Na červeném kotouči nad ním je stylizované S.
+II-P18,F-016,"689,687,836,763","Na horním štítku POLANKA CUP má číslice před „místo“ téměř rovný dřík s patkou. Připomíná jedničku, nelze vyloučit trojku. Nadpis a řádek s datem splývají s odleskem."
+II-P18,F-016,"505,1644,566,1659",Za velkým H je menší oblouček s vysokým dříkem. Čtu „MNHbL“.
+II-P18,F-016,"830,2783,897,2830",Tři pruhy pod postavou hráče tvoří S. Pod horní linkou jsou zřetelná písmena Z a H.
+II-P18,F-016,"932,2810,961,2825",V letopočtu pod slovenským nápisem není na konci zřetelná levá strana číslice. Připadá v úvahu 3 i 8.
+II-P18,F-016,"1326,3288,1393,3301",Na štítku „IV. místo“ jsou za pomlčkou čitelné krajní znaky P a a. Vnitřní písmena splývají.
+II-P18,F-016,"650,3891,715,3909",Pod nadpisem POLANKA CUP 2010 je číslice vlevo dole zahnutá podobně jako 3. Část tahu se slévá s tečkou.
