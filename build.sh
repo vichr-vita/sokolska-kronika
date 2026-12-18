@@ -12,7 +12,7 @@ script_dir="${BASH_SOURCE[0]%/*}"
 repo_root="$(cd -- "$script_dir" && pwd)"
 cd -- "$repo_root"
 
-version="3_0_0"
+version="4_0_0"
 prewar_output="out/predvalecna_kronika_v${version}.pdf"
 contemporary_output="out/soucasna_kronika_v${version}.pdf"
 
@@ -32,7 +32,7 @@ compile() {
   printf 'Created %s\n' "$output"
 }
 
-compile "Předválečná kronika" "chronicles/predvalecna/main.typ" "$prewar_output"
-compile "Současná kronika" "chronicles/soucasna/main.typ" "$contemporary_output"
+compile "Předválečná kronika (I. díl)" "edition/Sokolska-kronika-I.typ" "$prewar_output"
+compile "Současná kronika (II. díl)" "edition/Sokolska-kronika-II.typ" "$contemporary_output"
 
 printf 'Both chronicles built successfully.\n'

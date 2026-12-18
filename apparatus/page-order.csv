@@ -1,0 +1,243 @@
+page_id,primary,type
+I-001,G-001,desky
+I-002,N01-001,list
+I-003,N01-002,list
+I-004,N01-003,list
+I-005,N01-004,list
+I-006,N01-005,list
+I-007,N01-006,list
+I-008,N01-007,list
+I-009,N01-008,list
+I-010,N01-009,list
+I-011,N01-010,list
+I-012,N01-011,list
+I-013,N01-012,list
+I-014,N01-013,list
+I-015,N01-014,list
+I-016,N01-015,list
+I-017,N01-016,list
+I-018,N01-017,list
+I-019,N01-018,list
+I-020,N01-019,list
+I-021,N01-020,list
+I-022,N01-021,list
+I-023,N01-022,list
+I-024,N01-023,list
+I-025,N01-024,list
+I-026,N02-001,list
+I-027,N02-002,list
+I-028,N02-003,list
+I-029,N02-004,list
+I-030,N02-005,list
+I-031,N02-006,list
+I-032,N02-007,list
+I-033,N02-008,list
+I-034,N02-009,list
+I-035,N02-010,list
+I-036,N02-011,list
+I-037,N02-012,list
+I-038,N02-013,list
+I-039,N02-014,list
+I-040,N02-015,list
+I-041,N02-016,list
+I-042,N02-017,list
+I-043,N02-018,list
+I-044,N02-019,list
+I-045,N02-020,list
+I-046,N02-021,list
+I-047,N02-022,list
+I-048,N02-023,list
+I-049,N02-024,list
+I-050,N03-001,list
+I-051,N03-002,list
+I-052,N03-003,list
+I-053,N03-004,list
+I-054,N03-005,list
+I-055,N03-006,list
+I-056,N03-007,list
+I-057,N03-008,list
+I-058,N03-009,list
+I-059,N03-010,list
+I-060,N03-011,list
+I-061,N03-012,list
+I-062,N03-013,list
+I-063,N03-014,list
+I-064,N03-015,list
+I-065,N03-016,list
+I-066,N03-017,list
+I-067,N03-018,list
+I-068,N03-019,list
+I-069,N03-020,list
+I-070,N03-021,list
+I-071,N03-022,list
+I-072,N03-023,list
+I-073,N03-024,list
+I-074,N04-001,list
+I-075,N04-002,list
+I-076,N04-003,list
+I-077,N04-004,list
+I-078,N04-005,list
+I-079,N04-006,list
+I-080,N04-007,list
+I-081,N04-008,list
+I-082,N04-009,list
+I-083,N04-010,list
+I-084,N04-011,list
+I-085,N04-012,list
+I-086,N04-013,list
+I-087,N04-014,list
+I-088,N04-015,list
+I-089,N04-016,list
+I-090,N04-017,list
+I-091,N04-018,list
+I-092,N04-019,list
+I-093,N04-020,list
+I-094,N04-021,list
+I-095,N04-022,list
+I-096,N04-023,list
+I-097,N04-024,list
+I-098,N05-001,list
+I-099,N05-002,list
+I-100,N05-003,list
+I-101,N05-004,list
+I-102,N05-005,list
+I-103,N05-006,list
+I-104,N05-007,list
+I-105,N05-008,list
+I-106,N05-009,list
+I-107,N05-010,list
+I-108,N05-011,list
+I-109,N05-012,list
+I-110,N05-013,list
+I-111,N05-014,list
+I-112,N05-015,list
+I-113,N05-016,list
+I-114,N05-017,list
+I-115,N05-018,list
+I-116,N05-019,list
+I-117,N05-020,list
+I-118,N05-021,list
+I-119,N05-022,list
+I-120,N05-023,list
+I-121,N05-024,list
+I-122,N06-001,list
+I-123,N06-002,list
+I-124,N06-003,list
+I-125,N06-004,list
+I-126,N06-005,list
+I-127,N06-006,list
+I-128,N06-007,list
+I-129,N06-008,list
+I-130,N06-009,list
+I-131,N06-010,list
+I-132,N06-011,list
+I-133,N06-012,list
+I-134,N06-013,list
+I-135,N06-014,list
+I-136,N06-015,list
+I-137,N06-016,list
+I-138,N06-017,list
+I-139,N06-018,list
+I-140,N06-019,list
+I-141,N06-020,list
+I-142,N06-021,list
+I-143,N06-022,list
+I-144,N06-023,list
+I-145,N06-024,list
+I-146,N07-001,list
+I-147,N07-002,list
+I-148,N07-003,list
+I-149,N07-004,list
+I-150,N07-005,list
+I-151,N07-006,list
+I-152,N07-007,list
+I-153,N07-008,list
+I-154,N07-009,list
+I-155,N07-010,list
+I-156,N07-011,list
+I-157,N07-012,list
+I-158,N07-013,list
+I-159,N07-014,list
+I-159a,G-158a,vlepený zápis
+I-160,N07-015,list
+I-161,N07-016,list
+I-162,N07-017,list
+I-163,N07-018,list
+I-164,N07-019,list
+II-001,M-001,list
+II-002,M-002,list
+II-003,M-003,list
+II-004,M-004,list
+II-005,M-005,list
+II-006,G-vyber_rodinna_kronika-v_porube_jsem_prebral,list
+II-006a,G-vyber_rodinna_kronika-spolku,samostatný snímek rodinné kroniky
+II-006b,G-vyber_rodinna_kronika-v_sokolu,samostatný snímek rodinné kroniky
+II-007,G-vyber_rodinna_kronika-jednak_take_proto,list
+II-007a,G-vyber_rodinna_kronika-ze_svinova,samostatný snímek rodinné kroniky
+II-007b,G-vyber_rodinna_kronika-nasi_cinnost,samostatný snímek rodinné kroniky
+II-007c,G-vyber_rodinna_kronika-ukazali,samostatný snímek rodinné kroniky
+II-008,M-008,list
+II-009,M-009,list
+II-010,M-010,list
+II-011,M-011,list
+II-012,M-012,list
+II-013,M-013,list
+II-014,M-014,list
+II-015,M-015,list
+II-016,M-016,list
+II-017,M-017,list
+II-018,M-018,list
+II-019,M-019,list
+II-020,M-020,list
+II-021,M-021,list
+II-022,M-022,list
+II-023,M-023,list
+II-024,M-024,list
+II-025,M-025,list
+II-026,M-026,list
+II-027,M-027,list
+II-028,M-028,list
+II-029,M-029,list
+II-030,M-030,list
+II-031,C-036,list
+II-032,M-032,list
+II-033,M-033,list
+II-034,M-034,list
+II-035,K1-013,list
+II-036,K1-014,list
+II-037,K1-015,list
+II-038,K1-016,list
+II-039,K1-017,list
+II-040,K1-018,list
+II-041,K1-019,list
+II-042,K1-020,list
+II-043,K1-021,list
+II-044,K1-022,list
+II-045,K1-023,list
+II-046,K1-024,list
+II-047,K2-001,list
+II-048,K2-002,list
+II-049,K2-003,list
+II-050,K2-004,list
+II-051,K2-005,list
+II-052,K2-006,list
+II-053,K2-007,záběr na šířku
+II-054,W-001,článek z webu jednoty
+II-P01,G-clensky_prukaz-2,volná příloha
+II-P02,G-clensky_prukaz-1,volná příloha
+II-P03,G-clensky_prukaz-3,volná příloha
+II-P04,G-clensky_prukaz-4,volná příloha
+II-P05,G-hazena-1,"volná příloha, dvoustrana"
+II-P06,G-hazena-2,volná příloha
+II-P07,G-hazena-3,volná příloha
+II-P08,G-hazena-5,volná příloha
+II-P09,G-hazena-6,volná příloha
+II-P10,G-hazena-7,volná příloha
+II-P11,G-hazena-9,volná příloha
+II-P12,G-sokolsky_den-sokolsky_den_1,volná příloha
+II-P13,C-001,volná příloha
+II-P14,C-004,volná příloha
+II-P15,C-014,volná příloha
+II-P16,F-014,volná příloha
+II-P17,F-015,volná příloha
+II-P18,F-016,volná příloha
